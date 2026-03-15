@@ -1,0 +1,1381 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KAS Consultant Concierge | Expert-Led Precision</title>
+    <meta name="description"
+        content="AI finds the problem, Our Experts provide the Wisdom. Book a live consultation with KAS certified agronomists." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600&family=Noto+Nastaliq+Urdu:wght@400;600;700&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+    <style>
+        /* ── PAGE VARIABLES ── */
+        :root {
+            --cc-card: rgba(12, 22, 13, 0.85);
+            --cc-border: rgba(46, 204, 113, 0.15);
+            --cc-gold-border: rgba(212, 160, 23, 0.2);
+        }
+
+        /* ── HERO ── */
+        .cc-hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            background: radial-gradient(ellipse at 20% 50%, rgba(46, 204, 113, 0.09) 0%, transparent 55%),
+                radial-gradient(ellipse at 80% 30%, rgba(212, 160, 23, 0.07) 0%, transparent 50%),
+                var(--obs-1);
+            padding: 8rem 2rem 5rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cc-hero-grid {
+            position: absolute;
+            inset: 0;
+            background-image: linear-gradient(rgba(255, 255, 255, 0.018) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255, 255, 255, 0.018) 1px, transparent 1px);
+            background-size: 65px 65px;
+            pointer-events: none;
+        }
+
+        .cc-hero-inner {
+            max-width: 1280px;
+            margin: 0 auto;
+            width: 100%;
+            display: grid;
+            grid-template-columns: 1fr 420px;
+            gap: 5rem;
+            align-items: center;
+        }
+
+        @media(max-width:1000px) {
+            .cc-hero-inner {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+        }
+
+        .cc-eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: var(--gold-glass);
+            border: 1px solid var(--cc-gold-border);
+            border-radius: 100px;
+            padding: 6px 18px;
+            margin-bottom: 1.8rem;
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--gold);
+        }
+
+        /* Search Bar */
+        .cc-search-wrap {
+            background: rgba(15, 25, 16, 0.9);
+            border: 1px solid var(--cc-border);
+            border-radius: 16px;
+            padding: 6px 6px 6px 20px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            box-shadow: 0 8px 40px rgba(0, 0, 0, 0.4);
+            backdrop-filter: blur(20px);
+            margin-bottom: 2rem;
+            transition: border-color 0.3s;
+        }
+
+        .cc-search-wrap:focus-within {
+            border-color: var(--emerald);
+        }
+
+        .cc-search-wrap svg {
+            flex-shrink: 0;
+            color: var(--text-3);
+        }
+
+        .cc-search-wrap input {
+            flex: 1;
+            background: none;
+            border: none;
+            outline: none;
+            font-family: var(--ff-b);
+            font-size: 0.95rem;
+            color: #fff;
+        }
+
+        .cc-search-wrap input::placeholder {
+            color: var(--text-3);
+        }
+
+        .cc-cta-row {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        /* ── RIGHT: Soil + Profile Card ── */
+        .cc-right-visual {
+            position: relative;
+            display: flex;
+            justify-content: center;
+        }
+
+        .cc-soil-card {
+            width: 100%;
+            max-width: 420px;
+            background: linear-gradient(135deg, rgba(8, 20, 9, 0.95), rgba(15, 30, 16, 0.9));
+            border: 1px solid var(--cc-border);
+            border-radius: 28px;
+            overflow: hidden;
+            box-shadow: 0 32px 80px rgba(0, 0, 0, 0.6);
+        }
+
+        .cc-soil-top {
+            height: 180px;
+            position: relative;
+            background: linear-gradient(135deg, #0a180b, #071209);
+            border-bottom: 1px solid var(--cc-border);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .cc-soil-emoji {
+            font-size: 5rem;
+            filter: drop-shadow(0 0 30px rgba(46, 204, 113, 0.3));
+        }
+
+        /* golden grid overlay */
+        .cc-soil-top::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background-image: linear-gradient(rgba(212, 160, 23, 0.12) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(212, 160, 23, 0.12) 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+
+        .cc-soil-body {
+            padding: 1.5rem;
+        }
+
+        /* Profile Card inside */
+        .cc-profile-chip {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            background: rgba(6, 14, 7, 0.9);
+            border: 1px solid var(--cc-border);
+            border-radius: 14px;
+            padding: 14px 16px;
+            margin-bottom: 1rem;
+        }
+
+        .cc-avatar {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--emerald), var(--emerald-d));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.4rem;
+            font-weight: 800;
+            color: #000;
+            font-family: var(--ff-h);
+            flex-shrink: 0;
+            border: 2px solid rgba(46, 204, 113, 0.4);
+            position: relative;
+        }
+
+        .cc-online-dot {
+            position: absolute;
+            bottom: 1px;
+            right: 1px;
+            width: 12px;
+            height: 12px;
+            background: var(--emerald);
+            border-radius: 50%;
+            border: 2px solid var(--obs);
+            box-shadow: 0 0 8px var(--emerald);
+            animation: ping 2s infinite;
+        }
+
+        .cc-profile-info .name {
+            font-family: var(--ff-h);
+            font-weight: 700;
+            color: #fff;
+            font-size: 0.95rem;
+        }
+
+        .cc-profile-info .role {
+            font-size: 0.78rem;
+            color: var(--text-3);
+            margin-top: 2px;
+        }
+
+        .cc-verified {
+            margin-left: auto;
+            background: var(--gold-glass);
+            border: 1px solid var(--cc-gold-border);
+            border-radius: 100px;
+            padding: 3px 10px;
+            font-size: 0.68rem;
+            font-weight: 700;
+            color: var(--gold);
+            white-space: nowrap;
+        }
+
+        .cc-ai-suggest {
+            background: rgba(46, 204, 113, 0.07);
+            border: 1px solid rgba(46, 204, 113, 0.15);
+            border-radius: 12px;
+            padding: 12px 14px;
+            font-size: 0.82rem;
+            color: var(--text-2);
+            line-height: 1.5;
+        }
+
+        .cc-ai-suggest strong {
+            color: var(--emerald);
+        }
+
+        /* ── SPECIALIST MATRIX ── */
+        .cc-matrix-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5rem;
+        }
+
+        @media(max-width:900px) {
+            .cc-matrix-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .cc-doctor-card {
+            background: var(--cc-card);
+            border: 1px solid var(--obs-border);
+            border-radius: 24px;
+            overflow: hidden;
+            transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+        }
+
+        .cc-doctor-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5), 0 0 30px rgba(46, 204, 113, 0.07);
+            border-color: rgba(46, 204, 113, 0.3);
+        }
+
+        .cc-doc-header {
+            padding: 2rem 2rem 1.5rem;
+            background: linear-gradient(135deg, rgba(10, 22, 11, 0.9), rgba(8, 18, 9, 0.8));
+            display: flex;
+            align-items: flex-start;
+            gap: 1.2rem;
+        }
+
+        .cc-doc-avatar {
+            width: 64px;
+            height: 64px;
+            border-radius: 18px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            border: 2px solid var(--obs-border);
+            flex-shrink: 0;
+            position: relative;
+        }
+
+        .cc-doc-dot {
+            position: absolute;
+            top: -3px;
+            right: -3px;
+            width: 14px;
+            height: 14px;
+            border-radius: 50%;
+            border: 2px solid var(--obs);
+            box-shadow: 0 0 8px currentColor;
+        }
+
+        .cc-doc-dot.online {
+            background: var(--emerald);
+            color: var(--emerald);
+            box-shadow: 0 0 8px var(--emerald);
+            animation: ping 2s infinite;
+        }
+
+        .cc-doc-dot.offline {
+            background: rgba(255, 255, 255, 0.3);
+            color: transparent;
+        }
+
+        .cc-doc-meta .doc-name {
+            font-family: var(--ff-h);
+            font-weight: 700;
+            color: #fff;
+            font-size: 1.05rem;
+            margin-bottom: 4px;
+        }
+
+        .cc-doc-meta .doc-title {
+            font-size: 0.8rem;
+            color: var(--text-3);
+        }
+
+        .cc-doc-body {
+            padding: 1.2rem 2rem 2rem;
+        }
+
+        .cc-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin-bottom: 1.2rem;
+        }
+
+        .cc-tag {
+            padding: 4px 12px;
+            border-radius: 100px;
+            font-size: 0.72rem;
+            font-weight: 600;
+            background: var(--glass);
+            border: 1px solid var(--glass-b);
+            color: var(--emerald);
+        }
+
+        .cc-tag.gold {
+            background: var(--gold-glass);
+            border-color: var(--cc-gold-border);
+            color: var(--gold);
+        }
+
+        .cc-doc-stat-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 8px;
+            margin-bottom: 1.2rem;
+        }
+
+        .cc-stat-chip {
+            background: rgba(6, 14, 7, 0.8);
+            border: 1px solid var(--obs-border);
+            border-radius: 10px;
+            padding: 10px 12px;
+        }
+
+        .cc-stat-chip .val {
+            font-family: var(--ff-h);
+            font-weight: 700;
+            color: #fff;
+            font-size: 1.1rem;
+        }
+
+        .cc-stat-chip .lbl {
+            font-size: 0.7rem;
+            color: var(--text-3);
+            margin-top: 2px;
+        }
+
+        .cc-cases-link {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            color: var(--emerald);
+            font-size: 0.82rem;
+            font-weight: 600;
+            border-top: 1px solid var(--obs-border);
+            padding-top: 1rem;
+            margin-top: 0.5rem;
+            transition: gap 0.2s;
+        }
+
+        .cc-cases-link:hover {
+            gap: 10px;
+        }
+
+        .cc-cases-link svg {
+            transition: transform 0.2s;
+        }
+
+        .cc-cases-link:hover svg {
+            transform: translateX(4px);
+        }
+
+        /* ── SERVICE MODULES ── */
+        .cc-modules-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5rem;
+        }
+
+        @media(max-width:900px) {
+            .cc-modules-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .cc-module {
+            background: var(--cc-card);
+            border: 1px solid var(--obs-border);
+            border-radius: 24px;
+            padding: 2.5rem 2rem;
+            position: relative;
+            overflow: hidden;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .cc-module:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+        }
+
+        .cc-module::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background: linear-gradient(90deg, var(--emerald), var(--gold));
+            opacity: 0;
+            transition: opacity 0.3s;
+        }
+
+        .cc-module:hover::before {
+            opacity: 1;
+        }
+
+        .cc-mod-icon {
+            width: 56px;
+            height: 56px;
+            border-radius: 16px;
+            margin-bottom: 1.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.6rem;
+            background: rgba(46, 204, 113, 0.1);
+            border: 1px solid rgba(46, 204, 113, 0.2);
+        }
+
+        .cc-mod-label {
+            font-size: 0.7rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--emerald);
+            margin-bottom: 0.5rem;
+        }
+
+        .cc-mod-title {
+            font-family: var(--ff-h);
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: #fff;
+            margin-bottom: 0.8rem;
+        }
+
+        .cc-mod-desc {
+            font-size: 0.9rem;
+            color: var(--text-2);
+            line-height: 1.7;
+            margin-bottom: 1.5rem;
+        }
+
+        .cc-mod-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.82rem;
+            font-weight: 600;
+            color: var(--gold);
+            transition: gap 0.2s;
+        }
+
+        .cc-mod-link:hover {
+            gap: 12px;
+        }
+
+        .cc-mod-link-badge {
+            font-size: 0.65rem;
+            padding: 2px 8px;
+            border-radius: 100px;
+            background: var(--gold-glass);
+            border: 1px solid var(--cc-gold-border);
+            color: var(--gold);
+        }
+
+        /* ── CONSULTATION SUITE ── */
+        .cc-suite-grid {
+            display: grid;
+            grid-template-columns: 1fr 380px;
+            gap: 2rem;
+            align-items: start;
+        }
+
+        @media(max-width:1000px) {
+            .cc-suite-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .cc-video-window {
+            background: #000;
+            border-radius: 24px;
+            overflow: hidden;
+            border: 1px solid var(--cc-border);
+            position: relative;
+            aspect-ratio: 16/9;
+        }
+
+        .cc-video-bg {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            background: linear-gradient(135deg, #030d04, #071209, #0a1a0b);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .cc-video-placeholder {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100%;
+            gap: 1rem;
+        }
+
+        .cc-video-placeholder .icon {
+            font-size: 4rem;
+            filter: drop-shadow(0 0 20px rgba(46, 204, 113, 0.4));
+        }
+
+        .cc-live-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: rgba(255, 59, 48, 0.9);
+            color: #fff;
+            font-family: var(--ff-h);
+            font-weight: 700;
+            font-size: 0.72rem;
+            letter-spacing: 1px;
+            padding: 5px 14px;
+            border-radius: 100px;
+            backdrop-filter: blur(10px);
+        }
+
+        .cc-live-dot {
+            width: 6px;
+            height: 6px;
+            background: #fff;
+            border-radius: 50%;
+            animation: ping 1s infinite;
+        }
+
+        /* HUD overlays */
+        .cc-hud-item {
+            position: absolute;
+            background: rgba(6, 12, 7, 0.85);
+            backdrop-filter: blur(16px);
+            border: 1px solid var(--cc-border);
+            border-radius: 12px;
+            padding: 10px 14px;
+            font-size: 0.78rem;
+            color: var(--text-2);
+        }
+
+        .cc-hud-item strong {
+            color: var(--emerald);
+            display: block;
+            font-family: var(--ff-h);
+            font-weight: 700;
+        }
+
+        /* Draw canvas mockup */
+        .cc-canvas-hint {
+            position: absolute;
+            bottom: 1rem;
+            left: 1rem;
+            right: 1rem;
+            background: rgba(6, 12, 7, 0.9);
+            backdrop-filter: blur(16px);
+            border: 1px solid var(--cc-border);
+            border-radius: 12px;
+            padding: 12px 16px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 0.82rem;
+            color: var(--text-2);
+        }
+
+        .cc-canvas-hint span {
+            color: var(--gold);
+            font-weight: 600;
+        }
+
+        /* Data stream panel */
+        .cc-data-panel {
+            background: var(--cc-card);
+            border: 1px solid var(--obs-border);
+            border-radius: 24px;
+            padding: 1.8rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .cc-data-header {
+            font-family: var(--ff-h);
+            font-weight: 700;
+            color: #fff;
+            font-size: 0.95rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 0.5rem;
+        }
+
+        .cc-data-live {
+            font-size: 0.7rem;
+            background: rgba(46, 204, 113, 0.1);
+            border: 1px solid rgba(46, 204, 113, 0.2);
+            color: var(--emerald);
+            padding: 2px 10px;
+            border-radius: 100px;
+            font-weight: 600;
+        }
+
+        .cc-data-row {
+            background: rgba(6, 14, 7, 0.8);
+            border: 1px solid var(--obs-border);
+            border-radius: 12px;
+            padding: 12px 16px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .cc-data-row .label {
+            font-size: 0.78rem;
+            color: var(--text-3);
+        }
+
+        .cc-data-row .value {
+            font-family: var(--ff-h);
+            font-weight: 700;
+            font-size: 1rem;
+            color: #fff;
+        }
+
+        .cc-data-row .value.g {
+            color: var(--emerald);
+        }
+
+        .cc-data-row .value.gold {
+            color: var(--gold);
+        }
+
+        .cc-progress-bar {
+            height: 4px;
+            background: rgba(255, 255, 255, 0.07);
+            border-radius: 4px;
+            overflow: hidden;
+        }
+
+        .cc-progress-fill {
+            height: 100%;
+            border-radius: 4px;
+        }
+
+        /* ── BOTTOM CTA ── */
+        .cc-bottom-cta {
+            background: linear-gradient(135deg, rgba(46, 204, 113, 0.07), rgba(212, 160, 23, 0.07));
+            border: 1px solid rgba(46, 204, 113, 0.2);
+            border-radius: 28px;
+            padding: 5rem 3rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cc-bottom-cta::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, var(--emerald), transparent);
+        }
+
+        /* Utility */
+        .text-center {
+            text-align: center;
+        }
+
+        .section-eyebrow {
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--emerald);
+            font-family: var(--ff-h);
+            display: block;
+            margin-bottom: 12px;
+        }
+
+        .section-eyebrow.gold {
+            color: var(--gold);
+        }
+        @media(max-width: 768px) {
+            .cc-hero {
+                padding: 6rem 1rem 3rem;
+            }
+            .cc-doc-header {
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+                gap: 1rem;
+            }
+            .cc-doc-stat-row {
+                grid-template-columns: 1fr;
+            }
+            .cc-bottom-cta {
+                padding: 3rem 1.5rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Google Translate -->
+    <div id="google_translate_element" style="display:none;"></div>
+
+    <!-- ══ NAVBAR ══ -->
+    <nav id="navbar">
+        <div class="nav-wrap">
+            <a href="index.html" class="nav-logo" id="topLogo">
+                <div class="logo-hex">
+                    <svg viewBox="0 0 48 48" fill="none">
+                        <polygon points="24,3 45,13.5 45,34.5 24,45 3,34.5 3,13.5" stroke="#D4A017" stroke-width="1.5"
+                            fill="rgba(212,160,23,0.04)" />
+                        <path d="M17 24 Q20.5 15 24 24 Q27.5 33 31 24" stroke="#1DB97A" stroke-width="2.2" fill="none"
+                            stroke-linecap="round" />
+                        <circle cx="24" cy="24" r="3" fill="#D4A017" />
+                    </svg>
+                </div>
+                <span class="logo-wordmark">KAS<span class="logo-period">.</span></span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home <span class="ps-label">کور</span></a></li>
+                <li><a href="demo.html" class="nav-link">AR Ecosystem</a></li>
+                <li><a href="ai-doctor.html" class="nav-link">The AI Doctor</a></li>
+                <li><a href="drone-fleet.html" class="nav-link">Drone Fleet</a></li>
+                <li><a href="consultant.html" class="nav-link" style="color:var(--emerald); font-weight:700;">Concierge
+                        <span class="ps-label" style="color:var(--emerald-d);">مشاورت</span></a></li>
+                <li><a href="market-pulse.html" class="nav-link">Market Pulse</a></li>
+                <li><a href="traceability.html" class="nav-link">Traceability <span class="ps-label">تعقیب</span></a>
+                </li>
+                <li><a href="impact.html" class="nav-link">Impact <span class="ps-label">اغیز</span></a></li>
+            </ul>
+            <div class="nav-right">
+                <div class="has-dropdown">
+                    <button class="lang-switcher dropdown-trigger" aria-haspopup="true">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+                            <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" />
+                            <ellipse cx="12" cy="12" rx="4" ry="10" stroke="currentColor" stroke-width="2" />
+                            <path d="M2 12h20" stroke="currentColor" stroke-width="2" />
+                        </svg>
+                        EN
+                        <svg class="chevron" width="10" height="10" viewBox="0 0 24 24" fill="none">
+                            <path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" />
+                        </svg>
+                    </button>
+                    <div class="dropdown-panel" style="min-width:180px;left:auto;right:0;">
+                        <a href="#" class="dp-item notranslate" onclick="changeLanguage('en')"><span
+                                style="font-size:1.2rem;margin-right:8px;">🇬🇧</span>
+                            <div><span class="dp-title">English</span></div>
+                        </a>
+                        <a href="#" class="dp-item notranslate" onclick="changeLanguage('ps')"><span
+                                style="font-size:1.2rem;margin-right:8px;">🇵🇰</span>
+                            <div><span class="dp-title ps-font">پښتو</span><span class="dp-sub">Pashto</span></div>
+                        </a>
+                        <a href="#" class="dp-item notranslate" onclick="changeLanguage('ur')"><span
+                                style="font-size:1.2rem;margin-right:8px;">🇵🇰</span>
+                            <div><span class="dp-title ps-font">اردو</span><span class="dp-sub">Urdu</span></div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ══ 1. HERO ══ -->
+    <section class="cc-hero">
+        <div class="cc-hero-grid"></div>
+        <div class="cc-hero-inner">
+
+            <!-- LEFT: Text + Search -->
+            <div>
+                <!-- Breadcrumb -->
+                <div
+                    style="display:flex;align-items:center;gap:8px;margin-bottom:2rem;font-size:0.78rem;color:var(--text-3);">
+                    <a href="index.html" style="color:var(--text-3);transition:color 0.2s;"
+                        onmouseover="this.style.color='var(--emerald)'"
+                        onmouseout="this.style.color='var(--text-3)'">Home</a>
+                    <span>›</span><span>Solutions</span><span>›</span>
+                    <span style="color:var(--gold);font-weight:600;">Consultant Concierge</span>
+                </div>
+
+                <div class="cc-eyebrow">
+                    <span
+                        style="width:6px;height:6px;background:var(--gold);border-radius:50%;display:inline-block;animation:ping 2s infinite;"></span>
+                    KAS Consultant Concierge — مشاورتي خدمات
+                </div>
+
+                <h1 class="section-h2">
+                    Expert Agronomists,<br>
+                    <span class="text-gold">On Demand.</span>
+                </h1>
+                <p class="section-p" style="margin-bottom: 2.5rem; font-style: italic;">
+                    AI finds the problem, Our Experts provide the Wisdom. Instantly connect with verified
+                    Ph.D. Specialists for your specific crop issues.
+                </p>
+                <!-- AI Search Bar -->
+                <div class="cc-search-wrap">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                        <path d="M21 21l-4.35-4.35" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                        <circle cx="11" cy="11" r="8" stroke="currentColor" stroke-width="2" />
+                    </svg>
+                    <input type="text" placeholder="Type your issue: e.g., 'Peach leaf spots'" />
+                    <button class="btn-hero-primary"
+                        style="background:var(--gold)!important; color:#000!important; padding:0.6rem 1.2rem; font-size:0.85rem;">Find
+                        Specialist</button>
+                </div>
+                <!-- AI suggestion output -->
+                <div id="aiSuggest"
+                    style="display:none;background:rgba(46,204,113,0.08);border:1px solid rgba(46,204,113,0.2);border-radius:12px;padding:12px 16px;margin-bottom:1.5rem;font-size:0.88rem;color:var(--text-2);">
+                    <strong style="color:var(--emerald);">AI Suggestion:</strong> <span id="suggestText"></span>
+                </div>
+
+                <div class="cc-cta-row">
+                    <button class="btn-hero-primary"
+                        style="background:linear-gradient(135deg,var(--gold),var(--gold-d))!important;color:#000!important;font-weight:800!important;gap:8px;">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                            <path
+                                d="M15 10l4.553-2.069A1 1 0 0121 8.845v6.31a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                        </svg>
+                        Book a Live Consultation
+                    </button>
+                    <button class="btn-hero-ghost" style="gap:8px;">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                            <path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"
+                                stroke="currentColor" stroke-width="2" />
+                            <path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" stroke="currentColor" stroke-width="2" />
+                        </svg>
+                        Request Field Visit
+                    </button>
+                </div>
+            </div>
+
+            <!-- RIGHT: Visual Card -->
+            <div class="cc-right-visual">
+                <div class="cc-soil-card">
+                    <div class="cc-soil-top">
+                        <div class="cc-soil-emoji">🌱</div>
+                    </div>
+                    <div class="cc-soil-body">
+                        <!-- Active Doctor Profile -->
+                        <div class="cc-profile-chip">
+                            <div class="cc-avatar">
+                                A<div class="cc-online-dot"></div>
+                            </div>
+                            <div class="cc-profile-info">
+                                <div class="name">Dr. Ahmad Raza</div>
+                                <div class="role">Ph.D. Plant Pathology • Swat</div>
+                            </div>
+                            <span class="cc-verified">✓ Verified</span>
+                        </div>
+                        <div class="cc-ai-suggest">
+                            <strong>🤖 AI Match:</strong> Dr. Ahmad ke 312 cases mein se 94% Peach disease se related
+                            hain — <strong>Best Match for your query.</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══ 2. SPECIALIST MATRIX ══ -->
+    <section style="background:var(--obs-2);">
+        <div class="container">
+            <div class="text-center" style="margin-bottom:3.5rem;">
+                <span class="section-eyebrow">THE ELITE PANEL</span>
+                <h2 class="section-h2" style="margin:0.8rem 0 1rem;">The Specialist <span
+                        class="text-gold">Matrix</span></h2>
+                <p style="color:var(--text-2);max-width:520px;margin:0 auto;font-size:1.05rem;line-height:1.7;">KAS ke
+                    certified agronomists — har ek apne field mein Pakistan ka behtareen expert.</p>
+            </div>
+
+            <div class="cc-matrix-grid">
+
+                <!-- Dr. 1 — Online -->
+                <div class="cc-doctor-card">
+                    <div class="cc-doc-header">
+                        <div class="cc-doc-avatar"
+                            style="background:linear-gradient(135deg,rgba(46,204,113,0.15),rgba(46,204,113,0.05));">
+                            🌿<div class="cc-doc-dot online"></div>
+                        </div>
+                        <div class="cc-doc-meta">
+                            <div class="doc-name">Dr. Ahmad Raza</div>
+                            <div class="doc-title">Senior Plant Pathologist</div>
+                            <div style="margin-top:6px;"><span class="cc-verified" style="font-size:0.65rem;">✓ Verified
+                                    Specialist</span></div>
+                        </div>
+                    </div>
+                    <div class="cc-doc-body">
+                        <div class="cc-tags">
+                            <span class="cc-tag">Citrus Expert</span>
+                            <span class="cc-tag">Peach Disease</span>
+                            <span class="cc-tag gold">KPK Specialist</span>
+                        </div>
+                        <div class="cc-doc-stat-row">
+                            <div class="cc-stat-chip">
+                                <div class="val">312</div>
+                                <div class="lbl">Cases Solved</div>
+                            </div>
+                            <div class="cc-stat-chip">
+                                <div class="val" style="color:var(--emerald);">94%</div>
+                                <div class="lbl">Success Rate</div>
+                            </div>
+                        </div>
+                        <a href="#" class="cc-cases-link">
+                            View Recent Cases
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                                <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Dr. 2 — Online -->
+                <div class="cc-doctor-card" style="border-color:rgba(212,160,23,0.2);">
+                    <div class="cc-doc-header">
+                        <div class="cc-doc-avatar"
+                            style="background:linear-gradient(135deg,rgba(212,160,23,0.15),rgba(212,160,23,0.05));">
+                            🧪<div class="cc-doc-dot online"></div>
+                        </div>
+                        <div class="cc-doc-meta">
+                            <div class="doc-name">Dr. Sana Bibi</div>
+                            <div class="doc-title">Soil Nutritionist & Agronomist</div>
+                            <div style="margin-top:6px;"><span class="cc-verified" style="font-size:0.65rem;">✓ Verified
+                                    Specialist</span></div>
+                        </div>
+                    </div>
+                    <div class="cc-doc-body">
+                        <div class="cc-tags">
+                            <span class="cc-tag gold">Soil Health</span>
+                            <span class="cc-tag">Nutrient Deficiency</span>
+                            <span class="cc-tag">Organic Farming</span>
+                        </div>
+                        <div class="cc-doc-stat-row">
+                            <div class="cc-stat-chip">
+                                <div class="val">198</div>
+                                <div class="lbl">Cases Solved</div>
+                            </div>
+                            <div class="cc-stat-chip">
+                                <div class="val" style="color:var(--gold);">97%</div>
+                                <div class="lbl">Success Rate</div>
+                            </div>
+                        </div>
+                        <a href="#" class="cc-cases-link">
+                            View Recent Cases
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                                <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Dr. 3 — Offline -->
+                <div class="cc-doctor-card">
+                    <div class="cc-doc-header">
+                        <div class="cc-doc-avatar"
+                            style="background:linear-gradient(135deg,rgba(100,120,100,0.15),rgba(80,100,80,0.05));">
+                            🌾<div class="cc-doc-dot offline"></div>
+                        </div>
+                        <div class="cc-doc-meta">
+                            <div class="doc-name">Dr. Khalil Khan</div>
+                            <div class="doc-title">Crop Pathology Specialist</div>
+                            <div style="margin-top:6px;font-size:0.7rem;color:var(--text-3);">⏰ Available Tomorrow 9AM
+                            </div>
+                        </div>
+                    </div>
+                    <div class="cc-doc-body">
+                        <div class="cc-tags">
+                            <span class="cc-tag">Wheat & Rice</span>
+                            <span class="cc-tag">Fungal Disease</span>
+                            <span class="cc-tag gold">Punjab Expert</span>
+                        </div>
+                        <div class="cc-doc-stat-row">
+                            <div class="cc-stat-chip">
+                                <div class="val">445</div>
+                                <div class="lbl">Cases Solved</div>
+                            </div>
+                            <div class="cc-stat-chip">
+                                <div class="val" style="color:var(--emerald);">91%</div>
+                                <div class="lbl">Success Rate</div>
+                            </div>
+                        </div>
+                        <a href="#" class="cc-cases-link">
+                            View Recent Cases
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                                <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ══ 3. INTEGRATED SERVICE MODULES ══ -->
+    <section style="background:var(--obs-1);">
+        <div class="container">
+            <div class="text-center" style="margin-bottom:3.5rem;">
+                <span class="section-eyebrow gold">INTEGRATED SERVICES</span>
+                <h2 class="section-h2" style="margin:0.8rem 0 1rem;">Three Modules, <span class="text-gold">One
+                        Ecosystem</span></h2>
+                <p style="color:var(--text-2);max-width:500px;margin:0 auto;font-size:1.05rem;line-height:1.7;">Har
+                    service dusre KAS module se directly linked hai — ek seamless experience.</p>
+            </div>
+
+            <div class="cc-modules-grid">
+
+                <!-- Module A -->
+                <div class="cc-module">
+                    <div class="cc-mod-icon">🔬</div>
+                    <div class="cc-mod-label">Module A</div>
+                    <div class="cc-mod-title">Virtual Ward Rounds</div>
+                    <p class="cc-mod-desc">Doctor aapke AI Doctor ki purani scans ka muaina karta hai. Puri history —
+                        beemari ka safar, severity timeline, aur AI ke previous diagnoses — sab ek jagah.</p>
+                    <a href="ai-doctor.html" class="cc-mod-link">
+                        <span class="cc-mod-link-badge">→ AI Doctor</span>
+                        View Scan History
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+                            <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" />
+                        </svg>
+                    </a>
+                </div>
+
+                <!-- Module B -->
+                <div class="cc-module" style="border-color:var(--cc-gold-border);">
+                    <div class="cc-mod-icon" style="background:rgba(212,160,23,0.1);border-color:rgba(212,160,23,0.2);">
+                        🛸</div>
+                    <div class="cc-mod-label" style="color:var(--gold);">Module B</div>
+                    <div class="cc-mod-title">Drone-Assisted Inspection</div>
+                    <p class="cc-mod-desc">Consultant drone ko command karta hai ke makhsoos angle se photo le. Beemari
+                        ki gehrai directly call ke dauran dekhi ja sakti hai — live aerial feed.</p>
+                    <a href="drone-fleet.html" class="cc-mod-link">
+                        <span class="cc-mod-link-badge">→ Drone Fleet</span>
+                        Schedule Drone Now
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+                            <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" />
+                        </svg>
+                    </a>
+                </div>
+
+                <!-- Module C -->
+                <div class="cc-module">
+                    <div class="cc-mod-icon">📋</div>
+                    <div class="cc-mod-label">Module C</div>
+                    <div class="cc-mod-title">Prescription Vault</div>
+                    <p class="cc-mod-desc">Doctor ka "Certified Digital Nuskha" seedha KAS Store se link hota hai. Ek
+                        click par wo dawai mangwayein jo doctor ne suggest ki — verified aur authentic.</p>
+                    <a href="#" class="cc-mod-link">
+                        <span class="cc-mod-link-badge">→ KAS Store</span>
+                        Open Prescription Vault
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+                            <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" />
+                        </svg>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ══ 4. LIVE CONSULTATION SUITE ══ -->
+    <section style="background:var(--obs-2);">
+        <div class="container">
+            <div class="text-center" style="margin-bottom:3.5rem;">
+                <span class="section-eyebrow">CONSULTATION INTERFACE</span>
+                <h2 class="section-h2" style="margin:0.8rem 0 1rem;">The Live <span class="text-gold">Consultation
+                        Suite</span></h2>
+                <p style="color:var(--text-2);max-width:500px;margin:0 auto;font-size:1.05rem;line-height:1.7;">Call
+                    join karte hi — doctor ke paas aapka poora data stream hoga, live.</p>
+            </div>
+
+            <div class="cc-suite-grid">
+
+                <!-- Video window -->
+                <div>
+                    <div class="cc-video-window">
+                        <div class="cc-video-bg">
+                            <div class="cc-video-placeholder">
+                                <div class="icon">👨‍🔬</div>
+                                <div class="cc-live-badge">
+                                    <div class="cc-live-dot"></div> LIVE SESSION READY
+                                </div>
+                                <div style="font-size:0.82rem;color:var(--text-3);">Dr. Ahmad Raza • Plant Pathologist
+                                </div>
+                            </div>
+                        </div>
+                        <!-- HUD data overlays -->
+                        <div class="cc-hud-item" style="top:1rem;left:1rem;">
+                            <strong>🌡️ 24°C</strong> Swat Valley Weather
+                        </div>
+                        <div class="cc-hud-item" style="top:1rem;right:1rem;">
+                            <strong style="color:var(--gold);">99.8%</strong> Scan Confidence
+                        </div>
+                        <!-- Draw canvas hint -->
+                        <div class="cc-canvas-hint">
+                            ✏️ <span>Shared Canvas Active</span> — Doctor patte ke beemar hisse ko circle kar raha
+                            hai...
+                        </div>
+                    </div>
+                    <!-- Action row -->
+                    <div style="display:flex;gap:1rem;margin-top:1rem;flex-wrap:wrap;">
+                        <button class="btn-hero-primary"
+                            style="background:linear-gradient(135deg,var(--gold),var(--gold-d))!important;color:#000!important;font-weight:800!important;flex:1;justify-content:center;">
+                            Join Live Call Now
+                        </button>
+                        <button class="btn-hero-ghost" style="flex:1;justify-content:center;">
+                            Schedule for Later
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Data Stream Panel -->
+                <div class="cc-data-panel">
+                    <div class="cc-data-header">
+                        Real-Time Field Data
+                        <span class="cc-data-live">● LIVE</span>
+                    </div>
+
+                    <div class="cc-data-row">
+                        <div>
+                            <div class="label">Soil Moisture</div>
+                            <div style="margin-top:6px;">
+                                <div class="cc-progress-bar" style="width:120px;">
+                                    <div class="cc-progress-fill" style="width:68%;background:var(--emerald);"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="value g">68%</div>
+                    </div>
+
+                    <div class="cc-data-row">
+                        <div>
+                            <div class="label">AI Scan Severity</div>
+                            <div style="margin-top:6px;">
+                                <div class="cc-progress-bar" style="width:120px;">
+                                    <div class="cc-progress-fill" style="width:45%;background:var(--gold);"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="value gold">Medium</div>
+                    </div>
+
+                    <div class="cc-data-row">
+                        <div class="label">Last AI Scan</div>
+                        <div class="value" style="font-size:0.85rem;">2 hours ago</div>
+                    </div>
+
+                    <div class="cc-data-row">
+                        <div class="label">Drone Status</div>
+                        <div class="value g" style="font-size:0.85rem;">● Ready</div>
+                    </div>
+
+                    <div class="cc-data-row">
+                        <div class="label">Weather Forecast</div>
+                        <div class="value" style="font-size:0.85rem;">🌤 Clear / 24°C</div>
+                    </div>
+
+                    <div
+                        style="background:rgba(46,204,113,0.07);border:1px solid rgba(46,204,113,0.15);border-radius:12px;padding:14px;margin-top:0.5rem;">
+                        <div
+                            style="font-size:0.7rem;color:var(--text-3);margin-bottom:6px;text-transform:uppercase;letter-spacing:1px;">
+                            Doctor's Live Note</div>
+                        <div style="font-size:0.88rem;color:var(--text-2);line-height:1.6;font-style:italic;">"Moisture
+                            level thik hai, lekin AI scan ke mutabiq fungal infection early stage mein hai — spray
+                            schedule karna hoga..."</div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ══ 5. BOTTOM CTA ══ -->
+    <section style="background:var(--obs-1);">
+        <div class="container">
+            <div class="cc-bottom-cta">
+                <div style="font-size:3rem;margin-bottom:1rem;">🤝</div>
+                <span class="section-eyebrow" style="display:block;margin-bottom:16px;">THE SMART CHOICE</span>
+                <h2 class="section-h2" style="margin-bottom:1rem;">Not Sure Who to Call?</h2>
+                <p style="color:var(--text-2);max-width:580px;margin:0 auto 2.5rem;font-size:1.05rem;line-height:1.8;">
+                    Koi baat nahi. Hamara <strong style="color:var(--emerald);">AI Doctor</strong> aapki fasal ka scan
+                    karke khud behtareen expert suggest karega — bilkul free.
+                </p>
+                <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;">
+                    <a href="ai-doctor.html">
+                        <button class="btn-hero-primary"
+                            style="background:linear-gradient(135deg,var(--gold),var(--gold-d))!important;color:#000!important;font-weight:800!important;gap:8px;padding:1rem 2rem;">
+                            🤖 Let AI Doctor Suggest an Expert
+                        </button>
+                    </a>
+                    <button class="btn-hero-ghost" style="padding:1rem 2rem;">View All Specialists</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="footer">
+        <div class="footer-wrap">
+            <div class="footer-top">
+                <div class="footer-brand-col">
+                    <div class="footer-logo-row">
+                        <div class="logo-hex small-hex">
+                            <svg viewBox="0 0 48 48" fill="none">
+                                <polygon points="24,3 45,13.5 45,34.5 24,45 3,34.5 3,13.5" stroke="#D4A017"
+                                    stroke-width="1.5" fill="rgba(212,160,23,0.04)" />
+                                <path d="M17 24 Q20.5 15 24 24 Q27.5 33 31 24" stroke="#1DB97A" stroke-width="2.2"
+                                    fill="none" stroke-linecap="round" />
+                                <circle cx="24" cy="24" r="3" fill="#D4A017" />
+                            </svg>
+                        </div>
+                        <div>
+                            <div class="footer-wm">KAS<span style="color:var(--gold)">.</span></div>
+                            <div class="footer-tagline">Khyber Agri-Scan</div>
+                        </div>
+                    </div>
+                    <p class="footer-desc">Pakistan's first AI precision agriculture platform. Built in KPK, for KPK.
+                    </p>
+                    <div class="trust-stamp">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" fill="rgba(212,160,23,0.15)"
+                                stroke="#D4A017" stroke-width="1.5" />
+                            <path d="M9 12l2 2 4-4" stroke="#D4A017" stroke-width="2" stroke-linecap="round" />
+                        </svg>
+                        KAS Trust Certified · Gold Standard Agriculture
+                    </div>
+                </div>
+                <div class="footer-links-grid">
+                    <div class="fl-col">
+                        <div class="fl-heading">Solutions</div>
+                        <a href="ai-doctor.html">The AI Doctor</a>
+                        <a href="drone-fleet.html">Drone Fleet</a>
+                        <a href="demo.html">AR Ecosystem</a>
+                        <a href="market-pulse.html">Market Pulse</a>
+                        <a href="consultant.html">Consultant Concierge</a>
+                    </div>
+                    <div class="fl-col">
+                        <div class="fl-heading">Company</div>
+                        <a href="index.html">Home</a>
+                        <a href="#">About KAS</a>
+                        <a href="#">Careers</a>
+                        <a href="#">Press Kit</a>
+                    </div>
+                    <div class="fl-col">
+                        <div class="fl-heading">Support</div>
+                        <a href="#">FAQ</a>
+                        <a href="#">Contact Us</a>
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Terms of Service</a>
+                    </div>
+                </div>
+                <div class="footer-social-col">
+                    <div class="fl-heading">Follow KAS</div>
+                    <div class="social-icons">
+                        <a href="#" class="si" aria-label="Twitter/X"><svg width="16" height="16" viewBox="0 0 24 24"
+                                fill="currentColor">
+                                <path
+                                    d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.73-8.835L1.254 2.25H8.08l4.263 5.638z" />
+                            </svg></a>
+                        <a href="#" class="si" aria-label="Instagram"><svg width="16" height="16" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="2" width="20" height="20" rx="5" />
+                                <path d="M16 11.37a4 4 0 11-4.73-4.73A4 4 0 0116 11.37z" />
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                            </svg></a>
+                        <a href="#" class="si" aria-label="YouTube"><svg width="16" height="16" viewBox="0 0 24 24"
+                                fill="currentColor">
+                                <path
+                                    d="M22.54 6.42a2.78 2.78 0 00-1.95-1.95C18.88 4 12 4 12 4s-6.88 0-8.59.47a2.78 2.78 0 00-1.95 1.95A29 29 0 001 12a29 29 0 00.46 5.58A2.78 2.78 0 003.41 19.53C5.12 20 12 20 12 20s6.88 0 8.59-.47a2.78 2.78 0 001.95-1.95A29 29 0 0023 12a29 29 0 00-.46-5.58z" />
+                                <polygon points="9.75,15.02 15.5,12 9.75,8.98 9.75,15.02" fill="#050505" />
+                            </svg></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>&copy; 2026 KHYBER AGRI-SCAN — All rights reserved.</span>
+                <span class="ps-font" style="font-size:0.75rem;color:var(--text-3)">د پاکستان لپاره جوړ شوی</span>
+                <span>Made with 🌿 for Swat Valley</span>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="script.js"></script>
+    <script>
+        // AI Expert Suggest (simulated)
+        function suggestExpert() {
+            const q = document.getElementById('ccSearch').value.trim();
+            if (!q) return;
+            const suggestions = {
+                default: 'Dr. Ahmad Raza — Plant Pathologist — 94% match for your query. <a href="#" style="color:var(--gold);">Book Now →</a>',
+                soil: 'Dr. Sana Bibi — Soil Nutritionist — Perfect match for soil-related issues. <a href="#" style="color:var(--gold);">Book Now →</a>',
+                wheat: 'Dr. Khalil Khan — Crop Specialist — 312 wheat cases solved. <a href="#" style="color:var(--gold);">Book Now →</a>',
+            };
+            const low = q.toLowerCase();
+            let result = suggestions.default;
+            if (low.includes('soil') || low.includes('nutrient') || low.includes('mitti')) result = suggestions.soil;
+            if (low.includes('wheat') || low.includes('gandum') || low.includes('rust')) result = suggestions.wheat;
+            document.getElementById('suggestText').innerHTML = result;
+            document.getElementById('aiSuggest').style.display = 'block';
+        }
+        document.getElementById('ccSearch').addEventListener('keypress', e => { if (e.key === 'Enter') suggestExpert(); });
+    </script>
+    <script>
+        function googleTranslateElementInit() {
+            new google.translate.TranslateElement({ pageLanguage: 'en', includedLanguages: 'en,ps,ur', layout: google.translate.TranslateElement.InlineLayout.SIMPLE, autoDisplay: false }, 'google_translate_element');
+        }
+    </script>
+    <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+</body>
+
+</html>

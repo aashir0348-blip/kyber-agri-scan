@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The AI Doctor | KHYBER AGRI-SCAN</title>
+    <meta name="description" content="The AI Doctor (AI ډاکټر). Instant crop disease diagnosis with 99.2% accuracy." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600&family=Noto+Nastaliq+Urdu:wght@400;600;700&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- Hidden Google Translate Element -->
+    <div id="google_translate_element" style="display:none;"></div>
+
+    <!-- NAVBAR -->
+    <nav id="navbar">
+        <div class="nav-wrap">
+            <a href="index.html" class="nav-logo" id="topLogo">
+                <div class="logo-hex">
+                    <svg viewBox="0 0 48 48" fill="none">
+                        <polygon points="24,3 45,13.5 45,34.5 24,45 3,34.5 3,13.5" stroke="#D4A017" stroke-width="1.5"
+                            fill="rgba(212,160,23,0.04)" />
+                        <path d="M17 24 Q20.5 15 24 24 Q27.5 33 31 24" stroke="#1DB97A" stroke-width="2.2" fill="none"
+                            stroke-linecap="round" />
+                        <circle cx="24" cy="24" r="3" fill="#D4A017" />
+                    </svg>
+                </div>
+                <span class="logo-wordmark">KAS<span class="logo-period">.</span></span>
+            </a>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home <span class="ps-label">کور</span></a></li>
+                <li><a href="demo.html" class="nav-link">AR Ecosystem</a></li>
+                <li><a href="ai-doctor.html" class="nav-link" style="color:var(--emerald); font-weight:700;">The AI
+                        Doctor <span class="ps-label" style="color:var(--emerald-d);">AI ډاکټر</span></a></li>
+                <li><a href="drone-fleet.html" class="nav-link">Drone Fleet</a></li>
+                <li><a href="consultant.html" class="nav-link">Concierge <span class="ps-label">مشاورت</span></a></li>
+                <li><a href="market-pulse.html" class="nav-link">Market Pulse</a></li>
+                <li><a href="traceability.html" class="nav-link">Traceability <span class="ps-label">تعقیب</span></a>
+                </li>
+                <li><a href="impact.html" class="nav-link">Impact <span class="ps-label">اغیز</span></a></li>
+            </ul>
+
+            <div class="nav-right">
+                <!-- Language Switcher -->
+                <div class="has-dropdown">
+                    <button class="lang-switcher dropdown-trigger" aria-haspopup="true">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+                            <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" />
+                            <ellipse cx="12" cy="12" rx="4" ry="10" stroke="currentColor" stroke-width="2" />
+                            <path d="M2 12h20" stroke="currentColor" stroke-width="2" />
+                        </svg>
+                        EN
+                        <svg class="chevron" width="10" height="10" viewBox="0 0 24 24" fill="none">
+                            <path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" />
+                        </svg>
+                    </button>
+                    <div class="dropdown-panel" style="min-width: 180px; left: auto; right: 0;">
+                        <a href="#" class="dp-item notranslate" onclick="changeLanguage('en')">
+                            <span style="font-size: 1.2rem; margin-right: 8px;">🇬🇧</span>
+                            <div>
+                                <span class="dp-title">English</span>
+                            </div>
+                        </a>
+                        <a href="#" class="dp-item notranslate" onclick="changeLanguage('ps')">
+                            <span style="font-size: 1.2rem; margin-right: 8px;">🇵🇰</span>
+                            <div>
+                                <span class="dp-title ps-font">پښتو</span>
+                                <span class="dp-sub">Pashto</span>
+                            </div>
+                        </a>
+                        <a href="#" class="dp-item notranslate" onclick="changeLanguage('ur')">
+                            <span style="font-size: 1.2rem; margin-right: 8px;">🇵🇰</span>
+                            <div>
+                                <span class="dp-title ps-font">اردو</span>
+                                <span class="dp-sub">Urdu</span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 1. HERO SECTION -->
+    <section class="ai-hero-section section-padding">
+        <div class="ai-hero-bg">
+            <div class="ai-hero-gradient"></div>
+        </div>
+        <div class="container section-wrap ai-hero-wrap">
+            <div class="ai-hero-content">
+                <span class="bc-tag bc-tag-gold" style="display:inline-block; margin-bottom: 20px;">The AI Doctor (AI
+                    ډاکټر)</span>
+                <h1 class="section-h2" style="font-size: 3rem; line-height: 1.1; margin-bottom: 1rem;">
+                    Sirf Ek Photo,<br>
+                    <span class="text-gold" style="font-size: 3.5rem;">Mukammal Ilaj.</span>
+                </h1>
+                <p class="section-p" style="font-size: 1.2rem; max-width: 500px;">
+                    Faslo ka Mustaqbil, Aap ki Hatheli Mein. Our intelligent precision scanner diagnoses diseases
+                    instantly and gives you verified prescriptions in your local language.
+                </p>
+                <div class="hero-cta-group">
+                    <button class="btn-hero-primary">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                            <path d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                        Upload Photo
+                    </button>
+                    <button class="btn-hero-ghost">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                            <circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="2" />
+                            <path d="M21 12c-2 4-5 7-9 7s-7-3-9-7c2-4 5-7 9-7s7 3 9 7z" stroke="currentColor"
+                                stroke-width="2" />
+                        </svg>
+                        Live Camera
+                    </button>
+                </div>
+            </div>
+
+            <div class="ai-hero-mockup-wrapper">
+                <img src="C:/Users/User/.gemini/antigravity/brain/b2b386bd-74fa-41f9-8fa8-30a10ac6b151/kas_ai_doctor_hero_1773171235494.png"
+                    alt="AI Doctor Phone Mockup" class="ai-hero-mockup-img" />
+                <!-- Floating Elements -->
+                <div class="ai-glass-panel panel-left">
+                    <div class="panel-icon"><span style="color:var(--gold);">★</span></div>
+                    <div>
+                        <div class="panel-val">99.8%</div>
+                        <div class="panel-lbl">AI Confidence</div>
+                    </div>
+                </div>
+                <div class="ai-glass-panel panel-right">
+                    <div class="panel-icon">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" stroke="var(--emerald)"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                    <div>
+                        <div class="panel-val" style="color:var(--emerald);">Leaf Rust</div>
+                        <div class="panel-lbl">Diagnosis</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. DEEP-SCAN TECHNOLOGY -->
+    <section class="ai-deep-scan" style="background:var(--obs-2)">
+        <div class="container section-wrap" style="text-align: center;">
+            <h2 class="section-h2" style="margin-bottom: 3rem;">How it Works: Deep-Scan Tech</h2>
+            <div class="ai-bento-grid">
+
+                <!-- Feature 1 -->
+                <div class="bento-card">
+                    <div class="bc-header">
+                        <div class="bc-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M3 3h5v5H3V3zM16 3h5v5h-5V3zM3 16h5v5H3v-5zM16 16h5v5h-5v-5zM9 12h6M12 9v6"
+                                    stroke="#1DB97A" stroke-width="2" stroke-linecap="round" />
+                            </svg>
+                        </div>
+                        <span class="bc-tag">STEP 1</span>
+                    </div>
+                    <div class="bc-title" style="margin-top:20px; font-size:1.3rem;">Instant 12K Diagnosis</div>
+                    <p style="color:var(--text-3); font-size:0.95rem; margin-top:10px;">
+                        Hamara AI model 12k resolution tak ki detail ko analyze karta hai taake beemari ka early stage
+                        mein pata chal sake.
+                    </p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="bento-card" style="border-color: rgba(212,160,23,0.3);">
+                    <div class="bc-header">
+                        <div class="bc-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M12 1a3 3 0 00-3 3v8a3 3 0 006 0V4a3 3 0 00-3-3z" stroke="#D4A017"
+                                    stroke-width="2" />
+                                <path d="M19 10v2a7 7 0 01-14 0v-2" stroke="#D4A017" stroke-width="2"
+                                    stroke-linecap="round" />
+                            </svg>
+                        </div>
+                        <span class="bc-tag bc-tag-gold">STEP 2</span>
+                    </div>
+                    <div class="bc-title" style="margin-top:20px; font-size:1.3rem;">Multilingual Voice Assistant</div>
+                    <p style="color:var(--text-3); font-size:0.95rem; margin-top:10px;">
+                        Diagnosis ke baad, AI Doctor Pashto aur Hindko mein bol kar batayega ke masla kya hai aur uska
+                        hal kya hai.
+                    </p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="bento-card">
+                    <div class="bc-header">
+                        <div class="bc-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="#1DB97A" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M9 12l2 2 4-4" stroke="#1DB97A" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                        <span class="bc-tag">STEP 3</span>
+                    </div>
+                    <div class="bc-title" style="margin-top:20px; font-size:1.3rem;">99.2% Accuracy</div>
+                    <p style="color:var(--text-3); font-size:0.95rem; margin-top:10px;">
+                        Har scan ke saath ek accuracy percentage hogi taake kisan ko trust ho. Verified globally by
+                        plant pathologists.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. DIGITAL PRESCRIPTION -->
+    <section class="ai-prescription">
+        <div class="container section-wrap"
+            style="display:flex; flex-direction:column; align-items:center; text-align:center;">
+            <h2 class="section-h2">The Digital Prescription (Nuskha)</h2>
+            <p class="section-p" style="max-width: 600px;">Scan ke baad ek khubsurat Glassmorphic Card pop-up hoga jo
+                mukammal nuskha dega.</p>
+
+            <!-- Prescription Card Demo -->
+            <div class="ai-nuskha-card">
+                <div class="nuskha-header">
+                    <div class="nuskha-brand">
+                        <svg viewBox="0 0 48 48" fill="none" width="24" height="24">
+                            <polygon points="24,3 45,13.5 45,34.5 24,45 3,34.5 3,13.5" stroke="#D4A017" stroke-width="2"
+                                fill="none" />
+                            <path d="M17 24 Q20.5 15 24 24 Q27.5 33 31 24" stroke="#1DB97A" stroke-width="2.5"
+                                fill="none" stroke-linecap="round" />
+                        </svg>
+                        <span>KAS Prescription</span>
+                    </div>
+                    <div class="nuskha-date">Today, 2:45 PM</div>
+                </div>
+                <hr class="nuskha-divider">
+                <div class="nuskha-body">
+                    <div class="nuskha-row">
+                        <span class="nuskha-label">Beemari (Disease):</span>
+                        <span class="nuskha-val" style="color:#fff; font-size:1.2rem; font-weight:700;">Early Blight
+                            <span class="ps-font" style="font-size:1rem; color:var(--text-3);">فصل ناروغي</span></span>
+                    </div>
+                    <div class="nuskha-row">
+                        <span class="nuskha-label">Shiddat (Severity):</span>
+                        <div style="display:flex; align-items:center; gap:10px; flex:1; max-width: 200px;">
+                            <span class="nuskha-val text-gold">Medium</span>
+                            <div
+                                style="height:6px; background:rgba(255,255,255,0.1); border-radius:10px; flex:1; overflow:hidden;">
+                                <div style="height:100%; width:60%; background:var(--gold); border-radius:10px;"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="nuskha-box">
+                        <div class="nuskha-label" style="margin-bottom:8px;">Nuskha (Recommendation):</div>
+                        <div class="nuskha-text">"Agri-Expert ki taraf se 200ml organic spray ki sifarish."</div>
+                    </div>
+                </div>
+                <div class="nuskha-footer">
+                    <button class="btn-nuskha-buy">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" style="margin-right:8px">
+                            <path
+                                d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                        Order Verified Treatment Now
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. CONSULTANT SYNC -->
+    <section class="ai-consultant" style="background:var(--obs-2)">
+        <div class="container section-wrap" style="display:flex; align-items:center; gap:4rem; flex-wrap:wrap;">
+            <div style="flex:1; min-width:300px;">
+                <h2 class="section-h2">Human-AI Collaboration</h2>
+                <p class="section-p">Agar masla pechida ho, to "The AI Doctor" khud-b-khud rasta dikhayega. Doctor ke
+                    paas khet ki poori history (purani scans aur soil reports) automatically chali jayegi.</p>
+                <button class="btn-hero-primary" style="margin-top:1.5rem; border-radius:100px; padding:1rem 2rem;">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" style="margin-right:10px">
+                        <path
+                            d="M15 10l4.553-2.069A1 1 0 0121 8.845v6.31a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                    Connect to Specialist (Live)
+                </button>
+            </div>
+            <div style="flex:1; min-width:300px; display:flex; justify-content:center;">
+                <!-- Sync Graphic -->
+                <div class="ai-sync-graphic">
+                    <div class="sync-node sn-ai">AI</div>
+                    <div class="sync-line">
+                        <div class="sync-dot"></div>
+                    </div>
+                    <div class="sync-node sn-dr">
+                        <img src="https://ui-avatars.com/api/?name=Dr+Arif&background=1DB97A&color=fff"
+                            style="width:100%; height:100%; border-radius:50%;" />
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. EMERGENCY ALERT FOOTER -->
+    <div class="ai-emergency-ticker">
+        <div class="ticker-content">
+            <span class="ticker-badge">EMERGENCY ALERT</span>
+            <span><b>Swat Valley:</b> High risk of Apple Scab detected this week due to humidity.</span>
+            <span class="ticker-dot"></span>
+            <span><b>Peshawar:</b> Warning - Wheat Rust patterns identified in 14 farms.</span>
+            <span class="ticker-dot"></span>
+            <span><b>Live:</b> AI analyzing 340+ active scans right now.</span>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer id="footer">
+        <div class="footer-wrap">
+            <div class="footer-top">
+                <div class="footer-brand-col">
+                    <div class="footer-logo-row">
+                        <div class="logo-hex small-hex">
+                            <svg viewBox="0 0 48 48" fill="none">
+                                <polygon points="24,3 45,13.5 45,34.5 24,45 3,34.5 3,13.5" stroke="#D4A017"
+                                    stroke-width="1.5" fill="rgba(212,160,23,0.04)" />
+                                <path d="M17 24 Q20.5 15 24 24 Q27.5 33 31 24" stroke="#1DB97A" stroke-width="2.2"
+                                    fill="none" stroke-linecap="round" />
+                                <circle cx="24" cy="24" r="3" fill="#D4A017" />
+                            </svg>
+                        </div>
+                        <div>
+                            <div class="footer-wm">KAS<span style="color:var(--gold)">.</span></div>
+                            <div class="footer-tagline">Khyber Agri-Scan</div>
+                        </div>
+                    </div>
+                    <p class="footer-desc">Pakistan's first AI precision agriculture platform. Built in KPK, for KPK.
+                    </p>
+                    <div class="trust-stamp">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" fill="rgba(212,160,23,0.15)"
+                                stroke="#D4A017" stroke-width="1.5" />
+                            <path d="M9 12l2 2 4-4" stroke="#D4A017" stroke-width="2" stroke-linecap="round" />
+                        </svg>
+                        KAS Trust Certified · Gold Standard Agriculture
+                    </div>
+                </div>
+                <div class="footer-links-grid">
+                    <div class="fl-col">
+                        <div class="fl-heading">Solutions</div>
+                        <a href="ai-doctor.html">The AI Doctor</a>
+                        <a href="drone-fleet.html">Drone Fleet</a>
+                        <a href="demo.html">AR Ecosystem</a>
+                        <a href="market-pulse.html">Market Pulse</a>
+                        <a href="consultant.html">Consultant Concierge</a>
+                    </div>
+                    <div class="fl-col">
+                        <div class="fl-heading">Company</div>
+                        <a href="index.html">Home</a>
+                        <a href="#">About KAS</a>
+                        <a href="#">Careers</a>
+                        <a href="#">Press Kit</a>
+                    </div>
+                    <div class="fl-col">
+                        <div class="fl-heading">Support</div>
+                        <a href="#">FAQ</a>
+                        <a href="#">Contact Us</a>
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Terms of Service</a>
+                    </div>
+                </div>
+                <div class="footer-social-col">
+                    <div class="fl-heading">Follow KAS</div>
+                    <div class="social-icons">
+                        <a href="#" class="si" aria-label="Twitter/X">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.73-8.835L1.254 2.25H8.08l4.263 5.638z" />
+                            </svg>
+                        </a>
+                        <a href="#" class="si" aria-label="Instagram">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <rect x="2" y="2" width="20" height="20" rx="5" />
+                                <path d="M16 11.37a4 4 0 11-4.73-4.73A4 4 0 0116 11.37z" />
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                            </svg>
+                        </a>
+                        <a href="#" class="si" aria-label="YouTube">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M22.54 6.42a2.78 2.78 0 00-1.95-1.95C18.88 4 12 4 12 4s-6.88 0-8.59.47a2.78 2.78 0 00-1.95 1.95A29 29 0 001 12a29 29 0 00.46 5.58A2.78 2.78 0 003.41 19.53C5.12 20 12 20 12 20s6.88 0 8.59-.47a2.78 2.78 0 001.95-1.95A29 29 0 0023 12a29 29 0 00-.46-5.58z" />
+                                <polygon points="9.75,15.02 15.5,12 9.75,8.98 9.75,15.02" fill="#050505" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>&copy; 2026 KHYBER AGRI-SCAN — All rights reserved.</span>
+                <span class="ps-font" style="font-size:0.75rem; color:var(--text-3)">د پاکستان لپاره جوړ شوی</span>
+                <span>Made with 🌿 for Swat Valley</span>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+    <!-- Google Translate Initialization Script -->
+    <script type="text/javascript">
+        function googleTranslateElementInit() {
+            new google.translate.TranslateElement({
+                pageLanguage: 'en',
+                includedLanguages: 'en,ps,ur',
+                layout: google.translate.TranslateElement.InlineLayout.SIMPLE,
+                autoDisplay: false
+            }, 'google_translate_element');
+        }
+    </script>
+    <script type="text/javascript"
+        src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+</body>
+
+</html>

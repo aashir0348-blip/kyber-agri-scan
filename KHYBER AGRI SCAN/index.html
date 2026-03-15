@@ -1,0 +1,1168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KHYBER AGRI-SCAN (KAS) — The Future of Farming is Here</title>
+  <meta name="description"
+    content="Pakistan's first AI-powered precision agriculture platform. AR crop scanning, autonomous drones, satellite intelligence. Built for Khyber's farmers." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600&family=Noto+Nastaliq+Urdu:wght@400;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- Hidden Google Translate Element -->
+  <div id="google_translate_element" style="display:none;"></div>
+
+  <!-- ══════════════════════════════════
+       NAVBAR — Glassmorphic w/ Pashto Dropdowns
+  ══════════════════════════════════ -->
+  <nav id="navbar">
+    <div class="nav-wrap">
+      <!-- Logo -->
+      <a href="#" class="nav-logo" id="topLogo">
+        <div class="logo-hex">
+          <svg viewBox="0 0 48 48" fill="none">
+            <polygon points="24,3 45,13.5 45,34.5 24,45 3,34.5 3,13.5" stroke="#D4A017" stroke-width="1.5"
+              fill="rgba(212,160,23,0.04)" />
+            <polygon points="24,9 39,17.5 39,34.5 24,41 9,34.5 9,17" stroke="#1DB97A" stroke-width="1" fill="none"
+              opacity="0.5" />
+            <path d="M17 24 Q20.5 15 24 24 Q27.5 33 31 24" stroke="#1DB97A" stroke-width="2.2" fill="none"
+              stroke-linecap="round" />
+            <circle cx="24" cy="24" r="3" fill="#D4A017" />
+            <circle cx="24" cy="24" r="1.2" fill="#050505" />
+          </svg>
+        </div>
+        <span class="logo-wordmark">KAS<span class="logo-period">.</span></span>
+      </a>
+
+      <!-- Main Nav Links -->
+      <ul class="nav-menu" id="navMenu">
+        <!-- Solutions Dropdown -->
+        <li class="has-dropdown">
+          <button class="nav-link dropdown-trigger" aria-haspopup="true">
+            Solutions <span class="ps-label">حلونه</span>
+            <svg class="chevron" width="12" height="12" viewBox="0 0 24 24" fill="none">
+              <path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" />
+            </svg>
+          </button>
+          <div class="dropdown-panel">
+            <a href="ai-doctor.html" class="dp-item">
+              <div class="dp-icon ai">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                  <circle cx="12" cy="12" r="3" stroke="#1DB97A" stroke-width="2" />
+                  <path d="M3 3h5V7M16 3h5v4M21 21h-5v-4M8 21H3v-5" stroke="#1DB97A" stroke-width="2"
+                    stroke-linecap="round" />
+                </svg>
+              </div>
+              <div>
+                <span class="dp-title">The AI Doctor</span>
+                <span class="dp-sub ps-font">AI ډاکټر — Real-time crop disease scanning</span>
+              </div>
+            </a>
+            <a href="demo.html" class="dp-item">
+              <div class="dp-icon"
+                style="background: rgba(212, 160, 23, 0.1); border: 1px solid rgba(212, 160, 23, 0.2)">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                  <rect x="3" y="3" width="18" height="18" rx="4" stroke="#D4A017" stroke-width="2" />
+                  <path d="M8 12h8m-4-4v8" stroke="#D4A017" stroke-width="2" stroke-linecap="round" />
+                </svg>
+              </div>
+              <div>
+                <span class="dp-title">AR Ecosystem Vision</span>
+                <span class="dp-sub">Interactive 12K Concept Mockup</span>
+              </div>
+            </a>
+            <a href="drone-fleet.html" class="dp-item">
+              <div class="dp-icon drone">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                  <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" stroke="#D4A017" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <div>
+                <span class="dp-title">Drone Fleet</span>
+                <span class="dp-sub ps-font">ډرون الوتکې — Autonomous spray & scan drones</span>
+              </div>
+            </a>
+            <a href="consultant.html" class="dp-item">
+              <div class="dp-icon consult">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2M9 11a4 4 0 100-8 4 4 0 000 8zM23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"
+                    stroke="#1DB97A" stroke-width="2" stroke-linecap="round" />
+                </svg>
+              </div>
+              <div>
+                <span class="dp-title">Consultant Concierge</span>
+                <span class="dp-sub ps-font">مشاور خدمتونه — Book a PhD agronomist</span>
+              </div>
+            </a>
+          </div>
+        </li>
+        <li><a href="market-pulse.html" class="nav-link">Market Pulse <span class="ps-label">د بازار نبض</span></a></li>
+        <li><a href="traceability.html" class="nav-link">Traceability <span class="ps-label">تعقیب</span></a></li>
+        <li><a href="impact.html" class="nav-link">Impact <span class="ps-label">اغیز</span></a></li>
+      </ul>
+
+      <!-- Nav Right -->
+      <div class="nav-right">
+        <!-- Language Switcher -->
+        <div class="has-dropdown">
+          <button class="lang-switcher dropdown-trigger" aria-haspopup="true">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+              <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" />
+              <ellipse cx="12" cy="12" rx="4" ry="10" stroke="currentColor" stroke-width="2" />
+              <path d="M2 12h20" stroke="currentColor" stroke-width="2" />
+            </svg>
+            EN
+            <svg class="chevron" width="10" height="10" viewBox="0 0 24 24" fill="none">
+              <path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" />
+            </svg>
+          </button>
+          <div class="dropdown-panel" style="min-width: 180px; left: auto; right: 0;">
+            <a href="#" class="dp-item notranslate" onclick="changeLanguage('en')">
+              <span style="font-size: 1.2rem; margin-right: 8px;">🇬🇧</span>
+              <div>
+                <span class="dp-title">English</span>
+              </div>
+            </a>
+            <a href="#" class="dp-item notranslate" onclick="changeLanguage('ps')">
+              <span style="font-size: 1.2rem; margin-right: 8px;">🇵🇰</span>
+              <div>
+                <span class="dp-title ps-font">پښتو</span>
+                <span class="dp-sub">Pashto</span>
+              </div>
+            </a>
+            <a href="#" class="dp-item notranslate" onclick="changeLanguage('ur')">
+              <span style="font-size: 1.2rem; margin-right: 8px;">🇵🇰</span>
+              <div>
+                <span class="dp-title ps-font">اردو</span>
+                <span class="dp-sub">Urdu</span>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <button class="btn-login" id="loginBtn">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+            <path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2M12 11a4 4 0 100-8 4 4 0 000 8z" stroke="currentColor"
+              stroke-width="2" />
+          </svg>
+          ننوتل / Login
+        </button>
+        <a href="#hero-cta" class="btn-nav-cta">Experience the Scan</a>
+        <button class="hamburger" id="hamburger" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ══════════════════════════════════
+       HERO — The Digital Front Door
+  ══════════════════════════════════ -->
+  <section id="hero"
+    style="min-height: 100vh; position: relative; display: flex; align-items: center; padding: 7rem 2rem 8rem; overflow: hidden; background: #000;">
+    <!-- Cinematic Background (Mockup of 4K Slow-Mo Video) -->
+    <div style="position: absolute; inset: 0; z-index: 0;">
+      <div
+        style="position: absolute; inset: 0; background-image: url('file:///C:/Users/User/.gemini/antigravity/brain/ea718c98-5ca4-4ae3-888a-e1437c2c2e64/kas_home_hero_mockup_1773442138880.png'); background-size: cover; background-position: center; filter: blur(4px); opacity: 0.7; transform: scale(1.05); animation: slowPan 30s linear infinite alternate;">
+      </div>
+      <div
+        style="position: absolute; inset: 0; background: linear-gradient(to right, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.4) 50%, rgba(0,0,0,0.7) 100%), linear-gradient(to bottom, rgba(0,0,0,0.3) 0%, rgba(0,0,0,0.8) 100%);">
+      </div>
+    </div>
+
+    <!-- Drone Animation -->
+    <div class="drone-flyby" style="z-index: 1;">
+      <svg viewBox="0 0 100 100" fill="none">
+        <path d="M20 50h60M50 20v60M25 25l50 50M75 25L25 75" stroke="#1DB97A" stroke-width="2" opacity="0.6" />
+        <circle cx="50" cy="50" r="15" fill="#0A150C" stroke="#1DB97A" stroke-width="2" />
+        <circle cx="20" cy="50" r="8" fill="#1DB97A" opacity="0.3" class="propeller" />
+        <circle cx="80" cy="50" r="8" fill="#1DB97A" opacity="0.3" class="propeller" />
+        <circle cx="50" cy="20" r="8" fill="#1DB97A" opacity="0.3" class="propeller" />
+        <circle cx="50" cy="80" r="8" fill="#1DB97A" opacity="0.3" class="propeller" />
+      </svg>
+      <div class="drone-beam"></div>
+    </div>
+
+    <div
+      style="position: relative; z-index: 2; max-width: 1400px; margin: 0 auto; width: 100%; display: grid; grid-template-columns: 1.2fr 1fr; gap: 3rem; align-items: center;">
+
+      <!-- Text Side -->
+      <div class="hero-text-side">
+        <h1
+          style="font-family: var(--ff-h); font-weight: 800; font-size: clamp(3rem, 5vw, 4.5rem); line-height: 1.1; color: #fff; margin-bottom: 1.5rem; letter-spacing: -1px;">
+          THE <span class="text-gold">FUTURE</span> OF <span class="text-gold">FARMING</span> IS HERE.<br>
+          <span class="ps-font"
+            style="font-size: clamp(2rem, 3vw, 2.5rem); color: var(--emerald); font-weight: 700; display: block; margin-top: 1.5rem; margin-bottom: 0.5rem; line-height: 1.4; letter-spacing: normal; text-align: left; word-spacing: 0.2em;">د کرنې راتلونکی دلته دی</span>
+        </h1>
+
+        <p
+          style="font-size: 1.3rem; color: #fff; font-weight: 600; margin-bottom: 1rem; max-width: 600px; line-height: 1.4;">
+          AI-Driven Precision for a Prosperous Khyber.
+        </p>
+
+        <p style="font-size: 1.05rem; color: var(--text-2); margin-bottom: 2rem; max-width: 550px; line-height: 1.6;">
+          Experience the world's first Anti-Gravity Agri-Scanner. Point, Scan, and Protect your orchards with the
+          combined intelligence of AI and Expert Agronomists.
+        </p>
+
+        <p style="font-size: 1.1rem; color: var(--emerald); font-style: italic; margin-bottom: 3rem; text-align: left;">
+          "Har Patta, Ek Kahani. Har Scan, Ek Hal."
+        </p>
+
+        <!-- Glassmorphism Buttons -->
+        <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+          <!-- Primary (Liquid Gold) -->
+          <a href="#live-scanner"
+            style="background: rgba(212, 160, 23, 0.15); backdrop-filter: blur(10px); border: 1px solid rgba(212, 160, 23, 0.4); color: var(--gold); padding: 16px 32px; border-radius: 100px; font-weight: 600; font-size: 0.95rem; display: inline-flex; align-items: center; justify-content: center; transition: all 0.3s ease; box-shadow: 0 0 20px rgba(212, 160, 23, 0.15); letter-spacing: 1px; text-transform: uppercase;">
+            EXPERIENCE THE SCAN
+          </a>
+
+          <!-- Secondary (Half-White Border) -->
+          <a href="drone-fleet.html"
+            style="background: rgba(255, 255, 255, 0.05); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.3); color: #fff; padding: 16px 32px; border-radius: 100px; font-weight: 600; font-size: 0.95rem; display: inline-flex; align-items: center; justify-content: center; transition: all 0.3s ease; letter-spacing: 1px; text-transform: uppercase;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" style="margin-right: 8px;">
+              <polygon points="5 3 19 12 5 21 5 3" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+            Watch the Drone Fleet
+          </a>
+        </div>
+      </div>
+
+      <!-- Mockup Side -->
+      <div class="hero-mockup-side"
+        style="position: relative; display: flex; justify-content: center; align-items: center; padding-top: 2rem;">
+        <img
+          src="file:///C:/Users/User/.gemini/antigravity/brain/ea718c98-5ca4-4ae3-888a-e1437c2c2e64/kas_home_hero_mockup_1773442138880.png"
+          alt="Matte Titanium iPhone 15 Pro HUD"
+          style="width: 100%; max-width: 450px; height: auto; border-radius: 32px; filter: drop-shadow(0 40px 80px rgba(0,0,0,0.8)); transform: rotate(-5deg) translateY(-10px); border: 2px solid rgba(255,255,255,0.08); animation: floatMockup 6s ease-in-out infinite alternate;" />
+
+        <!-- Mockup Gold HUD Element -->
+        <div
+          style="position: absolute; top: 15%; right: 0; background: rgba(212, 160, 23, 0.1); backdrop-filter: blur(15px); border: 1px solid rgba(212, 160, 23, 0.3); padding: 0.8rem 1.2rem; border-radius: 12px; display: flex; align-items: center; gap: 10px; box-shadow: 0 10px 30px rgba(0,0,0,0.5); animation: floatMockup 7s ease-in-out infinite alternate-reverse;">
+          <div
+            style="width: 8px; height: 8px; background: var(--gold); border-radius: 50%; box-shadow: 0 0 10px var(--gold); animation: ping 2s infinite;">
+          </div>
+          <div
+            style="color: var(--gold); font-family: monospace; font-size: 0.8rem; font-weight: 600; letter-spacing: 1px;">
+            HUD ACTIVE</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- The Trust Indicators (Proof Bar) -->
+    <div
+      style="position: absolute; bottom: 0; left: 0; width: 100%; background: linear-gradient(90deg, rgba(6,14,6,0.9), rgba(10,25,15,0.95), rgba(6,14,6,0.9)); backdrop-filter: blur(20px); border-top: 1px solid rgba(255,255,255,0.05); z-index: 3;">
+      <div
+        style="max-width: 1400px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; padding: 1.2rem 2rem; flex-wrap: wrap; gap: 1rem;">
+
+        <div style="display: flex; align-items: center; gap: 10px;">
+          <div style="color: var(--emerald); font-size: 1.2rem;">✓</div>
+          <div style="color: #fff; font-size: 0.85rem; font-weight: 600; letter-spacing: 0.5px;">AI Accuracy: <span
+              style="color: var(--text-3); font-weight: 400;">99.2% Verified</span></div>
+        </div>
+
+        <div style="display: flex; align-items: center; gap: 10px;">
+          <div style="color: var(--emerald); font-size: 1.2rem;">👁</div>
+          <div style="color: #fff; font-size: 0.85rem; font-weight: 600; letter-spacing: 0.5px;">Tech Stack: <span
+              style="color: var(--text-3); font-weight: 400;">Powered by Vision AI & LiDAR</span></div>
+        </div>
+
+        <div style="display: flex; align-items: center; gap: 10px;">
+          <div style="color: var(--emerald); font-size: 1.2rem;">🎙</div>
+          <div style="color: #fff; font-size: 0.85rem; font-weight: 600; letter-spacing: 0.5px;">Language: <span
+              style="color: var(--text-3); font-weight: 400;">Full Pashto & Hindko Support</span></div>
+        </div>
+
+        <div style="display: flex; align-items: center; gap: 10px;">
+          <div style="color: var(--emerald); font-size: 1.2rem;">👨‍🔬</div>
+          <div style="color: #fff; font-size: 0.85rem; font-weight: 600; letter-spacing: 0.5px;">Network: <span
+              style="color: var(--text-3); font-weight: 400;">50+ Ph.D. Consultants Online</span></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <style>
+    @keyframes slowPan {
+      from {
+        background-position: 0% 50%;
+        transform: scale(1.05);
+      }
+
+      to {
+        background-position: 100% 50%;
+        transform: scale(1.1);
+      }
+    }
+
+    .btn-hero-primary:hover {
+      background: rgba(212, 160, 23, 0.25) !important;
+      transform: translateY(-2px);
+    }
+
+    .btn-hero-ghost:hover {
+      background: rgba(255, 255, 255, 0.1) !important;
+      transform: translateY(-2px);
+    }
+
+    @media (max-width: 900px) {
+      #hero>div:nth-child(3) {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+
+      .hero-text-side h1,
+      .hero-text-side p {
+        text-align: center !important;
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .hero-text-side>div {
+        justify-content: center !important;
+      }
+    }
+  </style>
+
+  <!-- Scroll indicator -->
+  <div class="hero-scroll">
+    <div class="scroll-pill">
+      <div class="scroll-thumb"></div>
+    </div>
+    <span>Scroll to Explore</span>
+  </div>
+  </section>
+
+  <!-- ══════════════════════════════════
+       LIVE LEAF SCANNER — Interactive Demo
+  ══════════════════════════════════ -->
+  <section id="live-scanner">
+    <div class="section-wrap">
+      <div class="section-eyebrow">TRY IT NOW</div>
+      <h2 class="section-h2">The AI <span class="text-gold">Doctor</span> is In</h2>
+      <p class="section-p">Upload a photo of a diseased leaf to see the KAS diagnosis engine in real-time.</p>
+
+      <div class="scanner-container">
+
+        <!-- Upload Area -->
+        <div class="scanner-upload-area" id="scanUploadArea">
+          <input type="file" id="scanFileInput" accept="image/*" class="scan-file-input">
+          <div class="scan-upload-content" id="scanUploadContent">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none">
+              <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4" stroke="#1DB97A" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" />
+              <path d="M17 8l-5-5-5 5" stroke="#1DB97A" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" />
+              <path d="M12 3v12" stroke="#1DB97A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            <div class="su-title">Drag & Drop a Leaf Image</div>
+            <div class="su-sub">or click to browse from your device</div>
+            <button class="btn-hero-ghost su-btn" onclick="document.getElementById('scanFileInput').click()">Choose
+              Image</button>
+          </div>
+
+          <!-- Image Preview & Scanning Overlay -->
+          <div class="scan-preview-wrapper" id="scanPreviewWrapper">
+            <img src="" alt="Uploaded Leaf" id="scanPreviewImg">
+            <!-- Scanning Grid & Laser -->
+            <div class="scan-overlay" id="scanOverlay">
+              <div class="scan-grid"></div>
+              <div class="scan-laser"></div>
+              <div class="scan-status-badge">
+                <div class="kicker-dot" style="animation-duration: 0.8s;"></div>
+                ANALYZING...
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Results Panel -->
+        <div class="scanner-results-panel" id="scanResultsPanel">
+          <div class="srp-header">
+            <div class="srp-badge">SCAN COMPLETE</div>
+            <div class="srp-conf">98% Confidence</div>
+          </div>
+          <h3 class="srp-disease">Early Blight <span class="ps-font"
+              style="font-size:1rem;color:var(--text-2);margin-left:8px;">فصل ناروغي</span></h3>
+          <div class="srp-desc">A fungal disease caused by Alternaria solani. Commonly identified by dark, concentric
+            rings on older leaves.</div>
+
+          <div class="srp-action-grid">
+            <div class="srp-action-card">
+              <div class="sac-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="#1DB97A" stroke-width="2"
+                    stroke-linejoin="round" />
+                </svg>
+              </div>
+              <div class="sac-content">
+                <div class="sac-title">Organic Control</div>
+                <div class="sac-desc">Apply Copper Fungicide or Neem oil solution immediately. Ensure proper air
+                  circulation.</div>
+              </div>
+            </div>
+            <div class="srp-action-card">
+              <div class="sac-icon" style="background:rgba(212,160,23,0.1); border-color:rgba(212,160,23,0.3)">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                  <path d="M5 3v4M19 3v4M5 21V9h14v12" stroke="#D4A017" stroke-width="2" stroke-linecap="round" />
+                  <path d="M9 13h6M9 17h6" stroke="#D4A017" stroke-width="2" stroke-linecap="round" />
+                </svg>
+              </div>
+              <div class="sac-content">
+                <div class="sac-title">Chemical Treatment</div>
+                <div class="sac-desc">Chlorothalonil or Mancozeb application recommended (2g/Liter spray).</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="srp-footer">
+            <button class="btn-hero-primary" style="width:100%" onclick="resetScanner()">Scan Another Leaf</button>
+            <a href="#contact-section" class="btn-hero-ghost" style="width:100%; text-align:center;">Consult Dr. Arif
+              Kahn</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════
+       SMART DASHBOARD — Bento + 3D Phone
+  ══════════════════════════════════ -->
+  <section id="dashboard">
+    <div class="section-wrap">
+      <div class="section-eyebrow">THE INTELLIGENCE LAYER</div>
+      <h2 class="section-h2">Your Farm's <span class="text-gold">Smart Command Center</span></h2>
+      <p class="section-p">Everything from a single leaf scan to your entire field's satellite overview — unified in one
+        premium interface.</p>
+
+      <div class="bento-grid">
+
+        <!-- === PHONE MOCKUP (center) === -->
+        <div class="bento-phone" id="bentoPhone">
+          <div class="bento-phone-glow"></div>
+          <div class="phone-shell">
+            <div class="phone-notch-bar">
+              <div class="pnb-island"></div>
+            </div>
+            <div class="phone-inner-screen">
+              <!-- App status bar -->
+              <div class="ps-topbar">
+                <span>9:41</span>
+                <div class="ps-icons">
+                  <div class="psi-dot psi-dot-g"></div>
+                  <div class="psi-dot psi-dot-g"></div>
+                  <div class="psi-dot psi-dot-g"></div>
+                </div>
+              </div>
+              <!-- App greeting -->
+              <div class="ps-greeting">
+                <div>
+                  <div class="psg-hi">Assalam-o-Alaikum</div>
+                  <div class="psg-name">Malik Khan 👋</div>
+                </div>
+                <div class="psg-avatar">MK</div>
+              </div>
+              <!-- AR scan window -->
+              <div class="ps-ar-window">
+                <div class="ar-leaf-sim"></div>
+                <div class="ar-hud">
+                  <div class="ar-ring ar-r1"></div>
+                  <div class="ar-ring ar-r2"></div>
+                  <div class="ar-ring ar-r3"></div>
+                  <div class="ar-crossh ar-ch-h"></div>
+                  <div class="ar-crossh ar-ch-v"></div>
+                </div>
+                <div class="ar-badge-scan">
+                  <div class="ar-scan-pulse"></div>
+                  SCANNING
+                </div>
+                <div class="ar-pip-mini">
+                  <div class="apm-label">Field 88%</div>
+                  <div class="apm-bar">
+                    <div class="apm-fill"></div>
+                  </div>
+                </div>
+              </div>
+              <!-- Diagnosis card -->
+              <div class="ps-diagnosis">
+                <div class="psd-left">
+                  <div class="psd-label">AI DIAGNOSIS</div>
+                  <div class="psd-disease">Early Blight <span class="ps-font">فصل ناروغي</span></div>
+                </div>
+                <div class="psd-conf">98%</div>
+              </div>
+              <!-- Voice bar -->
+              <div class="ps-voice ps-layer" id="phoneVoiceLayer">
+                <div class="psv-mic">
+                  <svg width="10" height="12" viewBox="0 0 24 28">
+                    <rect x="8" y="0" width="8" height="16" rx="4" fill="#D4A017" />
+                    <path d="M4 14a8 8 0 0016 0" stroke="#D4A017" stroke-width="2" fill="none" />
+                  </svg>
+                </div>
+                <div class="psv-wave" id="phoneWave" style="opacity:0">
+                  <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+                </div>
+                <span class="psv-text" id="phoneVoiceText">Tap mic to speak</span>
+              </div>
+
+              <!-- Video Call UI (Hidden by default) -->
+              <div class="ps-video-call" id="phoneVideoLayer">
+                <div class="pvc-avatar">DR</div>
+                <div class="pvc-name">Dr. Arif Khan</div>
+                <div class="pvc-status">Connecting...</div>
+
+                <!-- End Call Button -->
+                <button class="btn-end-call" id="btnEndCall" title="End Call">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                    <path
+                      d="M4.98 9.01C7.8 5.92 11.92 4 16.5 4c4.58 0 8.7 1.92 11.52 5.01l-2.09 2.1c-2.38-2.43-5.74-3.95-9.43-3.95-3.69 0-7.05 1.52-9.43 3.95L4.98 9.01z"
+                      stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                    <path d="M12 14c-1.66 0-3-1.34-3-3V7c0-1.66 1.34-3 3-3s3 1.34 3 3v4c0 1.66-1.34 3-3 3z"
+                      stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                      opacity="0.4" />
+                    <path d="M12 21v-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                      stroke-linejoin="round" opacity="0.4" />
+                    <path d="M8 21h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                      stroke-linejoin="round" opacity="0.4" />
+                    <!-- Diagonal line for cut -->
+                    <line x1="2" y1="2" x2="22" y2="22" stroke="currentColor" stroke-width="2.5"
+                      stroke-linecap="round" />
+                  </svg>
+                </button>
+              </div>
+
+            </div>
+            <div class="phone-chin"></div>
+          </div>
+        </div>
+
+        <!-- === BENTO CARD A: Satellite Map === -->
+        <div class="bento-card bc-map bc-interactive" id="cardMap" data-reveal="left">
+          <div class="bc-header">
+            <div class="bc-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                <rect x="3" y="3" width="18" height="18" rx="2" stroke="#1DB97A" stroke-width="2" />
+                <path d="M3 9h18M9 21V9" stroke="#1DB97A" stroke-width="2" />
+              </svg>
+            </div>
+            <span class="bc-tag">LIVE</span>
+          </div>
+          <div class="bc-title">Satellite Field Map</div>
+          <div class="sat-map-visual">
+            <div class="smv-zone smv-healthy"></div>
+            <div class="smv-zone smv-warn"></div>
+            <div class="smv-zone smv-crit"></div>
+            <div class="smv-grid"></div>
+            <div class="smv-pin smv-p1">
+              <div class="smv-pin-dot"></div>
+            </div>
+            <div class="smv-pin smv-p2">
+              <div class="smv-pin-dot warning"></div>
+            </div>
+          </div>
+          <div class="bc-stat">
+            <span class="bc-stat-val">88%</span>
+            <span class="bc-stat-label">Overall Field Health</span>
+          </div>
+        </div>
+
+        <!-- === BENTO CARD B: Voice Assistant === -->
+        <div class="bento-card bc-voice bc-interactive" id="cardVoice" data-reveal="right">
+          <div class="bc-header">
+            <div class="bc-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                <path d="M12 1a3 3 0 00-3 3v8a3 3 0 006 0V4a3 3 0 00-3-3z" stroke="#D4A017" stroke-width="2" />
+                <path d="M19 10v2a7 7 0 01-14 0v-2" stroke="#D4A017" stroke-width="2" stroke-linecap="round" />
+              </svg>
+            </div>
+            <span class="bc-tag bc-tag-gold">ACTIVE</span>
+          </div>
+          <div class="bc-title">Pashto AI Voice</div>
+          <div class="voice-vis" id="voiceVis">
+            <div class="vv-ring vv-r1"></div>
+            <div class="vv-ring vv-r2"></div>
+            <div class="vv-ring vv-r3"></div>
+            <div class="vv-center">
+              <svg width="20" height="24" viewBox="0 0 24 28">
+                <rect x="8" y="0" width="8" height="16" rx="4" fill="#D4A017" />
+                <path d="M4 14a8 8 0 0016 0" stroke="#D4A017" stroke-width="2" fill="none" />
+                <line x1="12" y1="22" x2="12" y2="28" stroke="#D4A017" stroke-width="2" />
+              </svg>
+            </div>
+          </div>
+          <div class="voice-wave-bar" id="voiceWaveBar" style="opacity:0; transition:opacity 0.3s">
+            <span></span><span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span><span></span>
+            <span></span><span></span>
+          </div>
+          <div class="bc-ps-sample ps-font" id="voiceSampleText">"Tap to start speaking"</div>
+          <div class="bc-stat">
+            <span class="bc-stat-val" style="color:var(--gold)">3</span>
+            <span class="bc-stat-label">Languages: Pashto · Urdu · English</span>
+          </div>
+        </div>
+
+        <!-- === BENTO CARD C: Doctor on Call === -->
+        <div class="bento-card bc-doctor bc-interactive" id="cardDoctor" data-reveal="bottom">
+          <div class="bc-header">
+            <div class="bc-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M15 10l4.553-2.069A1 1 0 0121 8.845v6.31a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"
+                  stroke="#1DB97A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <span class="bc-tag">AVAILABLE</span>
+          </div>
+          <div class="bc-title">Doctor on Call</div>
+          <div class="doctor-card">
+            <div class="dc-avatar">
+              <div class="dc-av-inner">DR</div>
+              <div class="dc-online-ring"></div>
+            </div>
+            <div class="dc-info">
+              <div class="dc-name">Dr. Arif Khan, PhD</div>
+              <div class="dc-spec">Plant Pathology · Peshawar University</div>
+            </div>
+          </div>
+          <div class="dc-video-bar">
+            <div class="dcvb-dot"></div>
+            <span>Video consultation active</span>
+            <div class="dcvb-signal">
+              <div></div>
+              <div></div>
+              <div></div>
+            </div>
+          </div>
+          <div class="bc-stat">
+            <span class="bc-stat-val">24/7</span>
+            <span class="bc-stat-label">Agronomist Availability</span>
+          </div>
+        </div>
+
+        <!-- === BENTO CARD D: Quick Stats strip === -->
+        <div class="bento-card bc-stats" data-reveal="bottom">
+          <div class="bcs-row">
+            <div class="bcs-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" stroke="#1DB97A" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              <span class="bcs-v">40+</span>
+              <span class="bcs-l">Diseases</span>
+            </div>
+            <div class="bcs-sep"></div>
+            <div class="bcs-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                <circle cx="12" cy="12" r="10" stroke="#D4A017" stroke-width="2" />
+                <polyline points="12,6 12,12 16,14" stroke="#D4A017" stroke-width="2" stroke-linecap="round" />
+              </svg>
+              <span class="bcs-v">3s</span>
+              <span class="bcs-l">Scan Speed</span>
+            </div>
+            <div class="bcs-sep"></div>
+            <div class="bcs-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                <path d="M22 12h-4l-3 9L9 3l-3 9H2" stroke="#1DB97A" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+              <span class="bcs-v">98%</span>
+              <span class="bcs-l">Accuracy</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════
+       PRECISION DRONE — Interactive Hotspots
+  ══════════════════════════════════ -->
+  <section id="drone">
+    <div class="drone-bg-glow"></div>
+    <div class="section-wrap drone-wrap">
+      <div class="drone-text">
+        <div class="section-eyebrow">THE HARDWARE</div>
+        <h2 class="section-h2">Engineered for<br /><span class="text-gold">Precision Agriculture</span></h2>
+        <p class="section-p">Matte black carbon-fiber body. Hyperspectral imaging. Autonomous pathfinding. Every
+          component designed for Pakistan's demanding mountain terrain.</p>
+        <div class="drone-cta-group">
+          <a href="#contact-section" class="btn-hero-primary">Book Your Drone <span class="ps-font"
+              style="font-size:0.78rem">ډرون بک کړئ</span></a>
+          <a href="#" class="btn-hero-ghost">View Specs</a>
+        </div>
+      </div>
+      <div class="drone-visual-wrap" id="droneVisual">
+        <!-- SVG Drone Illustration -->
+        <div class="drone-model">
+          <div class="dm-body">
+            <!-- Central body -->
+            <div class="dm-center">
+              <div class="dm-core"></div>
+              <div class="dm-cam">
+                <div class="dm-cam-lens"></div>
+              </div>
+            </div>
+            <!-- Arms -->
+            <div class="dm-arm dm-arm-ne"></div>
+            <div class="dm-arm dm-arm-nw"></div>
+            <div class="dm-arm dm-arm-se"></div>
+            <div class="dm-arm dm-arm-sw"></div>
+            <!-- Propellers -->
+            <div class="dm-prop dm-prop-ne">
+              <div class="dm-blade dm-b1"></div>
+              <div class="dm-blade dm-b2"></div>
+            </div>
+            <div class="dm-prop dm-prop-nw">
+              <div class="dm-blade dm-b1"></div>
+              <div class="dm-blade dm-b2"></div>
+            </div>
+            <div class="dm-prop dm-prop-se">
+              <div class="dm-blade dm-b1"></div>
+              <div class="dm-blade dm-b2"></div>
+            </div>
+            <div class="dm-prop dm-prop-sw">
+              <div class="dm-blade dm-b1"></div>
+              <div class="dm-blade dm-b2"></div>
+            </div>
+            <!-- LED indicators -->
+            <div class="dm-led dm-led-ne"></div>
+            <div class="dm-led dm-led-nw"></div>
+            <div class="dm-led dm-led-se"></div>
+            <div class="dm-led dm-led-sw"></div>
+            <!-- Spray nozzle -->
+            <div class="dm-spray">
+              <div class="dm-nozzle"></div>
+              <div class="dm-spray-drops" id="sprayDrops"></div>
+            </div>
+          </div>
+          <div class="dm-shadow"></div>
+        </div>
+
+        <!-- Hotspots -->
+        <div class="hotspot hs-cam" data-tip="Hyperspectral Camera"
+          data-desc="Captures 40+ spectral bands. Detects disease invisible to the naked eye." data-x="50%"
+          data-y="58%">
+          <div class="hs-dot"></div>
+          <div class="hs-line"></div>
+          <div class="hs-label">Hyperspectral Camera</div>
+          <div class="hs-tooltip">
+            <div class="ht-title">Hyperspectral Camera</div>
+            <div class="ht-desc">Captures 40+ spectral bands. Detects disease invisible to the naked eye.</div>
+          </div>
+        </div>
+        <div class="hotspot hs-nozzle" data-x="50%" data-y="75%">
+          <div class="hs-dot gold-dot"></div>
+          <div class="hs-line gold-line"></div>
+          <div class="hs-label gold-label">Autonomous Spray Nozzle</div>
+          <div class="hs-tooltip">
+            <div class="ht-title">Autonomous Spray Nozzle</div>
+            <div class="ht-desc">Variable rate 0.2–5 L/min. Targets only diseased zones = 60% pesticide saving.</div>
+          </div>
+        </div>
+        <div class="hotspot hs-led">
+          <div class="hs-dot emerald-dot"></div>
+          <div class="hs-line emerald-line"></div>
+          <div class="hs-label emerald-label">Emerald LED Array</div>
+          <div class="hs-tooltip">
+            <div class="ht-title">Liquid Gold LED Array</div>
+            <div class="ht-desc">Status indicators visible from 200m. Waterproof IP67 rated lighting system.</div>
+          </div>
+        </div>
+        <div class="hotspot hs-battery">
+          <div class="hs-dot gold-dot"></div>
+          <div class="hs-line gold-line"></div>
+          <div class="hs-label gold-label">Smart Battery (6200 mAh)</div>
+          <div class="hs-tooltip">
+            <div class="ht-title">Smart Battery System</div>
+            <div class="ht-desc">6200 mAh LiPo. 45-min flight time. Auto return when 20% remaining.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════
+       GLOBAL TRACEABILITY MAP
+  ══════════════════════════════════ -->
+  <section id="traceability">
+    <div class="section-wrap">
+      <div class="trace-header">
+        <div>
+          <div class="section-eyebrow">B2B FEATURE</div>
+          <h2 class="section-h2">Global <span class="text-gold">Traceability</span></h2>
+          <p class="section-p">From orchard to export market — every KAS-certified fruit carries a verifiable digital
+            passport. Click a farm pin to see its full journey.</p>
+        </div>
+        <div class="trace-stat-box">
+          <div class="tsb-item"><span class="tsb-v">147</span><span class="tsb-l">Certified Orchards</span></div>
+          <div class="tsb-item"><span class="tsb-v">12</span><span class="tsb-l">Export Markets</span></div>
+        </div>
+      </div>
+
+      <div class="trace-map-wrap">
+        <!-- Stylized Pakistan map (KPK focus) -->
+        <div class="trace-map" id="traceMap">
+          <div class="tm-bg-grid"></div>
+
+          <!-- Supply route lines (SVG) -->
+          <svg class="tm-routes" viewBox="0 0 900 500" fill="none">
+            <path d="M 380 160 Q 500 120 620 200 Q 720 260 800 200" stroke="#D4A017" stroke-width="1.5"
+              stroke-dasharray="8,4" opacity="0.4" />
+            <path d="M 380 160 Q 300 220 200 300 Q 150 350 100 320" stroke="#D4A017" stroke-width="1.5"
+              stroke-dasharray="8,4" opacity="0.3" />
+            <path d="M 450 200 Q 550 400 700 420" stroke="#D4A017" stroke-width="1" stroke-dasharray="6,3"
+              opacity="0.25" />
+            <circle cx="380" cy="160" r="5" fill="#1DB97A" opacity="0.6" />
+            <circle cx="450" cy="200" r="4" fill="#1DB97A" opacity="0.5" />
+            <circle cx="340" cy="220" r="5" fill="#1DB97A" opacity="0.6" />
+          </svg>
+
+          <!-- Farm Pins -->
+          <div class="map-pin" style="left:42%;top:35%" data-farm="Swat Valley Peach Farm"
+            data-farmer="Ghulam Nabi Khan" data-scan="3 days ago" data-health="94%">
+            <div class="mp-dot"></div>
+            <div class="mp-pulse"></div>
+            <div class="mp-card">
+              <div class="mpc-top">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none">
+                  <circle cx="12" cy="12" r="10" stroke="#1DB97A" stroke-width="2" />
+                  <path d="M9 12l2 2 4-4" stroke="#1DB97A" stroke-width="2" stroke-linecap="round" />
+                </svg>
+                KAS Certified
+              </div>
+              <div class="mpc-name">Swat Valley Peach Farm</div>
+              <div class="mpc-sub">Farmer: Ghulam Nabi Khan</div>
+              <div class="mpc-row"><span>Last Scan:</span><span>3 days ago</span></div>
+              <div class="mpc-row"><span>Health:</span><span class="mpc-health">94%</span></div>
+            </div>
+          </div>
+          <div class="map-pin" style="left:38%;top:45%" data-farm="Malam Jabba Apple Orchard" data-farmer="Wazir Shah"
+            data-scan="Today" data-health="87%">
+            <div class="mp-dot"></div>
+            <div class="mp-pulse"></div>
+            <div class="mp-card">
+              <div class="mpc-top"><svg width="12" height="12" viewBox="0 0 24 24" fill="none">
+                  <circle cx="12" cy="12" r="10" stroke="#1DB97A" stroke-width="2" />
+                  <path d="M9 12l2 2 4-4" stroke="#1DB97A" stroke-width="2" stroke-linecap="round" />
+                </svg> KAS Certified</div>
+              <div class="mpc-name">Malam Jabba Apple Orchard</div>
+              <div class="mpc-sub">Farmer: Wazir Shah</div>
+              <div class="mpc-row"><span>Last Scan:</span><span>Today</span></div>
+              <div class="mpc-row"><span>Health:</span><span class="mpc-health">87%</span></div>
+            </div>
+          </div>
+          <div class="map-pin warn-pin" style="left:50%;top:52%" data-farm="Dir Valley Plum Farm"
+            data-farmer="Malik Daud" data-scan="5 days ago" data-health="61%">
+            <div class="mp-dot warn-dot"></div>
+            <div class="mp-pulse warn-pulse"></div>
+            <div class="mp-card">
+              <div class="mpc-top" style="color:var(--gold)"><svg width="12" height="12" viewBox="0 0 24 24"
+                  fill="none">
+                  <path
+                    d="M12 9v4m0 4h.01M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"
+                    stroke="#D4A017" stroke-width="2" />
+                </svg> Attention Needed</div>
+              <div class="mpc-name">Dir Valley Plum Farm</div>
+              <div class="mpc-sub">Farmer: Malik Daud</div>
+              <div class="mpc-row"><span>Last Scan:</span><span>5 days ago</span></div>
+              <div class="mpc-row"><span>Health:</span><span style="color:var(--gold)">61%</span></div>
+            </div>
+          </div>
+          <div class="map-pin" style="left:34%;top:38%" data-farm="Kalam Walnut Grove" data-farmer="Rehmat Gul"
+            data-scan="Yesterday" data-health="96%">
+            <div class="mp-dot"></div>
+            <div class="mp-pulse"></div>
+            <div class="mp-card">
+              <div class="mpc-top"><svg width="12" height="12" viewBox="0 0 24 24" fill="none">
+                  <circle cx="12" cy="12" r="10" stroke="#1DB97A" stroke-width="2" />
+                  <path d="M9 12l2 2 4-4" stroke="#1DB97A" stroke-width="2" stroke-linecap="round" />
+                </svg> KAS Certified</div>
+              <div class="mpc-name">Kalam Walnut Grove</div>
+              <div class="mpc-sub">Farmer: Rehmat Gul</div>
+              <div class="mpc-row"><span>Last Scan:</span><span>Yesterday</span></div>
+              <div class="mpc-row"><span>Health:</span><span class="mpc-health">96%</span></div>
+            </div>
+          </div>
+
+          <!-- Export labels -->
+          <div class="export-label" style="right:5%;top:30%">🇦🇪 Dubai</div>
+          <div class="export-label" style="left:8%;top:60%">🇸🇦 Riyadh</div>
+          <div class="export-label" style="right:10%;bottom:20%">🇬🇧 London</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════
+       IMPACT SECTION
+  ══════════════════════════════════ -->
+  <section id="impact">
+    <div class="section-wrap">
+      <div class="section-eyebrow">اغیز — IMPACT</div>
+      <h2 class="section-h2">Technology That <span class="text-gold">Empowers Communities</span></h2>
+      <div class="impact-grid">
+        <div class="impact-card">
+          <div class="ic-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="#1DB97A" stroke-width="2"
+                stroke-linejoin="round" />
+            </svg>
+          </div>
+          <h3>Carbon Credits</h3>
+          <p>Precision spraying reduces chemical runoff. KAS farms earn verified carbon credits tradeable on global
+            markets.</p>
+          <div class="ic-stat"><span>40%</span> reduction in agri-chemical use</div>
+        </div>
+        <div class="impact-card ic-featured">
+          <div class="ic-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+              <circle cx="12" cy="12" r="10" stroke="#D4A017" stroke-width="2" />
+              <path d="M9.09 9a3 3 0 015.83 1c0 2-3 3-3 3M12 17h.01" stroke="#D4A017" stroke-width="2"
+                stroke-linecap="round" />
+            </svg>
+          </div>
+          <h3>Farmer Education</h3>
+          <p>Free Pashto-language agronomy courses embedded in the app. KAS University is coming Q4 2025.</p>
+          <div class="ic-stat"><span>2,400+</span> farmers on the waitlist</div>
+        </div>
+        <div class="impact-card">
+          <div class="ic-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+              <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2M9 11a4 4 0 100-8 4 4 0 000 8z" stroke="#1DB97A"
+                stroke-width="2" stroke-linecap="round" />
+              <path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75" stroke="#1DB97A" stroke-width="2"
+                stroke-linecap="round" />
+            </svg>
+          </div>
+          <h3>Community Growth</h3>
+          <p>Rural youth trained as "KAS Field Technicians" — creating a new class of agri-tech jobs in KPK.</p>
+          <div class="ic-stat"><span>150+</span> tech jobs created (target 2025)</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════
+       CTA / CONTACT
+  ══════════════════════════════════ -->
+  <section id="contact-section">
+    <div class="contact-inner">
+      <div class="contact-glow-1"></div>
+      <div class="contact-glow-2"></div>
+      <div class="section-eyebrow">JOIN THE REVOLUTION</div>
+      <h2 class="cta-h2">Be the First Farmer <span class="text-gold">Powered by KAS</span></h2>
+      <p class="cta-p">Free during beta. Launching Swat Valley Q3 2025. Join 2,400+ farmers already on the waitlist.</p>
+      <form class="waitlist-form" id="waitlistForm">
+        <div class="wf-row">
+          <input type="text" placeholder="Aapka Naam / Your Name" id="wfName" required />
+          <input type="tel" placeholder="Phone / 03XX-XXXXXXX" id="wfPhone" required />
+        </div>
+        <select id="wfRegion">
+          <option value="">Select Your Region / خپل سیمه وټاکئ</option>
+          <option>Swat Valley</option>
+          <option>Dir District</option>
+          <option>Chitral</option>
+          <option>Buner</option>
+          <option>Shangla</option>
+          <option>Other KPK</option>
+        </select>
+        <button type="submit" class="btn-hero-primary wf-btn">
+          Secure My Spot
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+            <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+          </svg>
+        </button>
+      </form>
+      <div class="wf-success" id="wfSuccess">
+        <div class="wfs-icon">✅</div>
+        <div>
+          <strong>Shukriya, Malik!</strong><br />
+          <span class="ps-font">ستاسو نوم راجستر شو.</span> We'll contact you before launch.
+        </div>
+      </div>
+      <p class="wf-note">No credit card · No commitment · Cancel anytime</p>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════
+       FOOTER
+  ══════════════════════════════════ -->
+  <footer id="footer">
+    <div class="footer-wrap">
+      <div class="footer-top">
+        <div class="footer-brand-col">
+          <div class="footer-logo-row">
+            <div class="logo-hex small-hex">
+              <svg viewBox="0 0 48 48" fill="none">
+                <polygon points="24,3 45,13.5 45,34.5 24,45 3,34.5 3,13.5" stroke="#D4A017" stroke-width="1.5"
+                  fill="rgba(212,160,23,0.04)" />
+                <path d="M17 24 Q20.5 15 24 24 Q27.5 33 31 24" stroke="#1DB97A" stroke-width="2.2" fill="none"
+                  stroke-linecap="round" />
+                <circle cx="24" cy="24" r="3" fill="#D4A017" />
+              </svg>
+            </div>
+            <div>
+              <div class="footer-wm">KAS<span style="color:var(--gold)">.</span></div>
+              <div class="footer-tagline">Khyber Agri-Scan</div>
+            </div>
+          </div>
+          <p class="footer-desc">Pakistan's first AI precision agriculture platform. Built in KPK, for KPK.</p>
+          <!-- Trust Stamp -->
+          <div class="trust-stamp">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" fill="rgba(212,160,23,0.15)" stroke="#D4A017"
+                stroke-width="1.5" />
+              <path d="M9 12l2 2 4-4" stroke="#D4A017" stroke-width="2" stroke-linecap="round" />
+            </svg>
+            KAS Trust Certified · Gold Standard Agriculture
+          </div>
+        </div>
+        <div class="footer-links-grid">
+          <div class="fl-col">
+            <div class="fl-heading">Solutions</div>
+            <a href="ai-doctor.html">AI Doctor</a>
+            <a href="drone-fleet.html">Drone Fleet</a>
+            <a href="#dashboard">Satellite Maps</a>
+            <a href="traceability.html">Traceability</a>
+            <a href="consultant.html">Consultant Concierge</a>
+          </div>
+          <div class="fl-col">
+            <div class="fl-heading">Company</div>
+            <a href="#impact">Our Impact</a>
+            <a href="#">About KAS</a>
+            <a href="#">Careers</a>
+            <a href="#">Press Kit</a>
+          </div>
+          <div class="fl-col">
+            <div class="fl-heading">Support</div>
+            <a href="#">FAQ</a>
+            <a href="#">Contact Us</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+          </div>
+        </div>
+        <div class="footer-social-col">
+          <div class="fl-heading">Follow KAS</div>
+          <div class="social-icons">
+            <a href="#" class="si" aria-label="Twitter/X">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.73-8.835L1.254 2.25H8.08l4.263 5.638z" />
+              </svg>
+            </a>
+            <a href="#" class="si" aria-label="Instagram">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="2" width="20" height="20" rx="5" />
+                <path d="M16 11.37a4 4 0 11-4.73-4.73A4 4 0 0116 11.37z" />
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+              </svg>
+            </a>
+            <a href="#" class="si" aria-label="YouTube">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M22.54 6.42a2.78 2.78 0 00-1.95-1.95C18.88 4 12 4 12 4s-6.88 0-8.59.47a2.78 2.78 0 00-1.95 1.95A29 29 0 001 12a29 29 0 00.46 5.58A2.78 2.78 0 003.41 19.53C5.12 20 12 20 12 20s6.88 0 8.59-.47a2.78 2.78 0 001.95-1.95A29 29 0 0023 12a29 29 0 00-.46-5.58z" />
+                <polygon points="9.75,15.02 15.5,12 9.75,8.98 9.75,15.02" fill="#050505" />
+              </svg>
+            </a>
+            <a href="#" class="si" aria-label="LinkedIn">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z" />
+                <circle cx="4" cy="4" r="2" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 IMRANIC.AI — All rights reserved.</span>
+        <span class="ps-font" style="font-size:0.75rem; color:var(--text-muted)">د پاکستان لپاره جوړ شوی</span>
+        <span>Made with 🌿 for Swat Valley</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ══════════════════════════════════
+       LOGIN / SIGNUP MODAL
+  ══════════════════════════════════ -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal-box">
+      <button class="modal-close" id="modalClose" aria-label="Close">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+          <path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+        </svg>
+      </button>
+      <div class="modal-logo">
+        <div class="logo-hex" style="width:40px;height:40px">
+          <svg viewBox="0 0 48 48" fill="none">
+            <polygon points="24,3 45,13.5 45,34.5 24,45 3,34.5 3,13.5" stroke="#D4A017" stroke-width="1.5"
+              fill="none" />
+            <path d="M17 24 Q20.5 15 24 24 Q27.5 33 31 24" stroke="#1DB97A" stroke-width="2.2" fill="none"
+              stroke-linecap="round" />
+            <circle cx="24" cy="24" r="3" fill="#D4A017" />
+          </svg>
+        </div>
+        <span>KAS</span>
+      </div>
+      <div class="modal-tabs">
+        <button class="mtab active" id="mtabLogin">Login <span class="ps-font">ننوتل</span></button>
+        <button class="mtab" id="mtabSignup">Sign Up <span class="ps-font">ثبت نام</span></button>
+      </div>
+      <form class="modal-form" id="loginForm">
+        <input type="tel" placeholder="Phone Number / 03XX-XXXXXXX" />
+        <input type="password" placeholder="Password / پاسورډ" />
+        <button type="submit" class="btn-hero-primary" style="width:100%;justify-content:center">
+          Login to KAS
+        </button>
+        <p class="modal-link">Forgot password? <a href="#">Reset here</a></p>
+      </form>
+      <form class="modal-form hidden" id="signupForm">
+        <input type="text" placeholder="Full Name / بشپړ نوم" />
+        <input type="tel" placeholder="Phone / 03XX-XXXXXXX" />
+        <input type="password" placeholder="Create Password" />
+        <select>
+          <option>Select Region</option>
+          <option>Swat</option>
+          <option>Dir</option>
+          <option>Chitral</option>
+        </select>
+        <button type="submit" class="btn-hero-primary" style="width:100%;justify-content:center">
+          Create Account
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+
+  <!-- Google Translate Initialization Script -->
+  <script type="text/javascript">
+    function googleTranslateElementInit() {
+      new google.translate.TranslateElement({
+        pageLanguage: 'en',
+        includedLanguages: 'en,ps,ur',
+        layout: google.translate.TranslateElement.InlineLayout.SIMPLE,
+        autoDisplay: false
+      }, 'google_translate_element');
+    }
+  </script>
+  <script type="text/javascript"
+    src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+</body>
+
+</html>
